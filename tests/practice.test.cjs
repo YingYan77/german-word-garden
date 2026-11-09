@@ -306,3 +306,20 @@ test('review controls follow the selected interface language',()=>{
  assert.equal(app.get('#review-title').textContent,'词汇卡片');assert.equal(app.get('#review-close').textContent,'返回题目');
  assert.match(app.get('#review-content').innerHTML,/学习进度/);
 });
+
+test('tagesschau correction migrates saved typo labels without changing other card data',()=>{
+ const saved=seed.map(w=>({...w}));
+ saved[0].learningLabel='tageschau';saved[0].en='Personal meaning';saved[0].addedOn='2026-11-09';
+ saved[1].learningLabel='My source';
+ const app=boot({'wortgarten-offline-words':JSON.stringify(saved),'wortgarten-start-date-2026-10-17':'done'});
+ const stored=JSON.parse(app.store['wortgarten-offline-words']);
+ assert.equal(stored[0].learningLabel,'tagesschau');assert.equal(stored[0].en,'Personal meaning');assert.equal(stored[0].addedOn,'2026-11-09');
+ assert.equal(stored[1].learningLabel,'My source');
+ assert.ok(!app.get('#filter-source').innerHTML.includes('label:tageschau'));
+ assert.ok(app.get('#filter-source').innerHTML.includes('label:tagesschau'));
+ assert.equal(boot(app.store).run('words[0].learningLabel'),'tagesschau');
+});
+test('saving normalizes the old source spelling for newly edited or imported cards',()=>{
+ const app=boot();app.run("words[0].learningLabel='tageschau';persist()");
+ assert.equal(JSON.parse(app.store['wortgarten-offline-words'])[0].learningLabel,'tagesschau');
+});

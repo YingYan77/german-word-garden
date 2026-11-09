@@ -1,0 +1,22 @@
+{
+  "id": "zaehlen-verb",
+  "word": "zählen",
+  "type": "verb",
+  "learningLabel": "tageschau",
+  "addedOn": "2026-11-09",
+  "pron": "zählen → zählt → zählte → hat gezählt · regelmässig · etwas (Akkusativ) zählen; bis zehn zählen",
+  "en": "To count; also to matter or count as important. In your sentence, die Helfer is the plural subject and die Stimmen is the accusative plural object: the helpers counted the votes. Haben … gezählt is the active perfect tense. Mehrere Tage expresses duration in the accusative, without a preposition: “for several days”. Because this time phrase comes first, haben stays in second position, followed by the subject; gezählt goes at the end. Zählen is the general word for counting; auszählen emphasises tallying a whole set, especially ballots or votes. Compare Das zählt (that matters).",
+  "cn": "数；计数；也可表示重要、算数。原句 die Helfer 是复数主语，die Stimmen 是复数第四格宾语，表示工作人员清点选票。haben … gezählt 是主动语态现在完成时。Mehrere Tage 是表示持续时间的第四格，不带介词，意为“持续好几天”。时间短语放在句首时，haben 仍在第二位，主语随后，gezählt 放在句末。zählen 是通用的“计数”；auszählen 强调清点完整的一组选票或物品。另如 Das zählt（那才重要；那算数）。",
+  "de": "Das Kind zählt bis zehn.\nWir haben die Stimmen zweimal gezählt.\nBeim Lernen zählt nicht nur die Geschwindigkeit.",
+  "exen": "The child counts to ten.\nWe counted the votes twice.\nWhen learning, speed is not the only thing that matters.",
+  "excn": "孩子数到十。\n我们把选票清点了两遍。\n学习时，重要的不只是速度。",
+  "sourceDe": "Mehrere Tage haben die Helfer die Stimmen gezählt.",
+  "sourceEn": "The helpers counted the votes for several days.",
+  "sourceCn": "工作人员花了好几天清点选票。",
+  "quizDe": "zählen",
+  "quizEn": "to count|to matter",
+  "quizCn": "数|计数|重要|算数",
+  "verbPresent": "er zählt",
+  "verbPast": "er zählte",
+  "verbPerfect": "er hat gezählt"
+}

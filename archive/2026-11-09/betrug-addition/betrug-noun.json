@@ -1,0 +1,19 @@
+{
+  "id": "betrug-noun",
+  "word": "der Betrug",
+  "type": "noun",
+  "learningLabel": "tageschau",
+  "addedOn": "2026-11-09",
+  "pron": "meist ohne Plural · Genitiv: des Betrugs / des Betruges · Plural selten: die Betruge; üblich: die Betrugsfälle · betrügen → betrog → hat betrogen",
+  "en": "Fraud; deception; cheating. An act of deliberately misleading someone, often to gain an advantage or money. In Das war bestimmt Betrug, Betrug is a nominative complement after war, not an accusative object. Bestimmt is an adverb expressing the speaker’s certainty: “surely” or “definitely”. The statement expresses an assessment. Betrug is usually used without a plural; individual instances are commonly called Betrugsfälle. Related verb: betrügen (to deceive or cheat); person: der Betrüger / die Betrügerin.",
+  "cn": "欺诈；欺骗；作弊。指故意误导他人，通常为获得利益或金钱。Das war bestimmt Betrug 中，Betrug 是 war 后的第一格表语，不是第四格宾语。bestimmt 是表示说话人确信程度的副词，意为“肯定；一定”。这句话表达的是说话人的判断。Betrug 通常不用复数；具体的多起欺诈事件常说 Betrugsfälle。相关动词为 betrügen（欺骗；作弊），行为人为 der Betrüger / die Betrügerin（骗子）。",
+  "de": "Die Polizei untersucht einen möglichen Betrug.\nSie bemerkte den Betrug erst später.\nBeim Spielen ist Betrug nicht erlaubt.",
+  "exen": "The police are investigating possible fraud.\nShe only noticed the deception later.\nCheating is not allowed when playing games.",
+  "excn": "警方正在调查一起可能的欺诈事件。\n她后来才发现自己受了骗。\n玩游戏时不允许作弊。",
+  "sourceDe": "Das war bestimmt Betrug.",
+  "sourceEn": "That was surely fraud.",
+  "sourceCn": "那肯定是欺诈。",
+  "quizDe": "der Betrug",
+  "quizEn": "fraud|deception|cheating",
+  "quizCn": "欺诈|欺骗|作弊"
+}

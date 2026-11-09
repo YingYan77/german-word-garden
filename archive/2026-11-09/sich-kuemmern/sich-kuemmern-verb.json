@@ -1,0 +1,22 @@
+{
+  "id": "sich-kuemmern-verb",
+  "word": "sich kümmern",
+  "type": "verb",
+  "learningLabel": "tageschau",
+  "addedOn": "2026-11-09",
+  "pron": "sich kümmern → kümmert sich → kümmerte sich → hat sich gekümmert · sich um + Akkusativ kümmern",
+  "en": "To take care of; to look after; to attend to or deal with someone or something. The usual pattern is sich um jemanden/etwas kümmern: um takes the accusative. In your sentence, diese Parteien is the plural subject, sich is the reflexive pronoun, and um die Interessen is the prepositional phrase describing what they attend to. Interessen means interests, not interessant (interesting). Von arabischen Menschen means “of Arab people”; von takes the dative. The reflexive pronoun changes with the subject: ich kümmere mich, du kümmerst dich, er kümmert sich, wir kümmern uns. The participle is gekümmert; the perfect uses haben.",
+  "cn": "照顾；照料；关心并处理。常用结构为 sich um jemanden/etwas kümmern，um 后接第四格。原句 diese Parteien 是复数主语，sich 为反身代词，um die Interessen 说明它们关注或照顾哪些事务。Interessen 表示“利益”，不是形容词 interessant（有趣的）。von arabischen Menschen 表示“阿拉伯人的”，von 后用第三格。反身代词随主语变化：ich kümmere mich，du kümmerst dich，er kümmert sich，wir kümmern uns。第二分词为 gekümmert，完成时用 haben。",
+  "de": "Sie kümmert sich um ihre Grossmutter.\nWir haben uns um die Anmeldung gekümmert.\nKannst du dich bitte um die Pflanzen kümmern?",
+  "exen": "She looks after her grandmother.\nWe took care of the registration.\nCould you please look after the plants?",
+  "excn": "她照顾她的祖母。\n我们已经办理了报名事宜。\n你能帮忙照料这些植物吗？",
+  "sourceDe": "Diese Parteien kümmern sich um die Interessen von arabischen Menschen.",
+  "sourceEn": "These parties look after the interests of Arab people.",
+  "sourceCn": "这些政党关注并维护阿拉伯人的利益。",
+  "quizDe": "sich kümmern",
+  "quizEn": "to take care of|to look after|to attend to|to deal with",
+  "quizCn": "照顾|照料|关心并处理|处理",
+  "verbPresent": "er kümmert sich",
+  "verbPast": "er kümmerte sich",
+  "verbPerfect": "er hat sich gekümmert"
+}

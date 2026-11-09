@@ -1,0 +1,22 @@
+{
+  "id": "auszaehlen-verb",
+  "word": "auszählen",
+  "type": "verb",
+  "learningLabel": "tageschau",
+  "addedOn": "2026-11-09",
+  "pron": "auszählen → zählt aus → zählte aus → hat ausgezählt · regelmässig, trennbar · Stimmen / Stimmzettel auszählen",
+  "en": "To count or tally, especially votes, ballots or a complete set of items. Ausgezählt is the past participle of the separable verb auszählen: aus + ge + zählt. In your sentence, Jetzt sind alle Stimmen ausgezählt means “All the votes have now been counted”. Sind … ausgezählt describes the completed state (sein + participle; stative passive). Compare the counting process Die Stimmen werden ausgezählt and active perfect Die Helfer haben die Stimmen ausgezählt. Stimmen means votes here, rather than voices. Alle agrees with the plural Stimmen; alles means “everything” and does not fit before this plural noun.",
+  "cn": "清点；计数；统计，尤其用于选票、票数或一整组物品。ausgezählt 是可分动词 auszählen 的第二分词：aus + ge + zählt。原句 Jetzt sind alle Stimmen ausgezählt 意为“现在所有选票都已清点完毕”。sind … ausgezählt 描述完成后的状态（sein + 第二分词，状态被动）。对比表示过程的 Die Stimmen werden ausgezählt（正在计票）和主动完成时 Die Helfer haben die Stimmen ausgezählt（工作人员已清点选票）。Stimmen 在这里表示票数，而不是声音。alle 与复数 Stimmen 搭配；alles 表示“一切”，不能放在这个复数名词前。",
+  "de": "Nach der Wahl zählen die Helfer die Stimmen aus.\nWir haben alle Stimmzettel ausgezählt.\nDie Kassiererin zählt das Geld aus.",
+  "exen": "After the election, the helpers count the votes.\nWe have counted all the ballot papers.\nThe cashier counts out the money.",
+  "excn": "选举结束后，工作人员清点选票。\n我们已经清点完所有选票。\n收银员清点钱款。",
+  "sourceDe": "Jetzt sind alle Stimmen ausgezählt.",
+  "sourceEn": "All the votes have now been counted.",
+  "sourceCn": "现在所有选票都已清点完毕。",
+  "quizDe": "auszählen",
+  "quizEn": "to count|to tally|to count out",
+  "quizCn": "清点|计数|统计",
+  "verbPresent": "er zählt aus",
+  "verbPast": "er zählte aus",
+  "verbPerfect": "er hat ausgezählt"
+}

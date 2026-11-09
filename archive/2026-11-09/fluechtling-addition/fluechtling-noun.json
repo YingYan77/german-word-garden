@@ -1,0 +1,19 @@
+{
+  "id": "fluechtling-noun",
+  "word": "der Flüchtling",
+  "type": "noun",
+  "learningLabel": "tageschau",
+  "addedOn": "2026-11-09",
+  "pron": "Plural: die Flüchtlinge · Dativ Plural: den Flüchtlingen · Genitiv: des Flüchtlings · helfen + Dativ",
+  "en": "Refugee: a person who has fled their home, for example because of war or persecution. Flüchtlingen is the dative plural of der Flüchtling: die Flüchtlinge → den Flüchtlingen. In your sentence, helfen takes the dative, so the recipients of help are anderen Menschen, Frauen and Flüchtlingen. Without an article, the noun still has its dative plural ending -n. The perfect tense of helfen is hat geholfen. Note that -ling nouns are masculine but this noun is not an n-declension noun: accusative singular den Flüchtling, genitive des Flüchtlings. Die Geflüchteten is another common expression for people who have fled.",
+  "cn": "难民；因战争、迫害等原因逃离家园的人。Flüchtlingen 是 der Flüchtling 的复数第三格：die Flüchtlinge → den Flüchtlingen。原句 helfen 后接第三格，因此接受帮助的人用 anderen Menschen、Frauen 和 Flüchtlingen。即使没有冠词，复数第三格名词仍加 -n。helfen 的现在完成时为 hat geholfen。注意：该词为阳性，但不是弱变化名词；单数第四格为 den Flüchtling，第二格为 des Flüchtlings。die Geflüchteten 也是指逃离家园者的常见表达。",
+  "de": "Die Helfer unterstützen die Flüchtlinge.\nSie hilft Flüchtlingen bei der Wohnungssuche.\nEin Flüchtling erzählt von seiner Reise.",
+  "exen": "The volunteers support the refugees.\nShe helps refugees look for housing.\nA refugee talks about his journey.",
+  "excn": "志愿者们为难民提供支持。\n她帮助难民寻找住房。\n一名难民讲述自己的旅程。",
+  "sourceDe": "Er hat anderen Menschen geholfen, zum Beispiel Frauen und Flüchtlingen.",
+  "sourceEn": "He helped other people, for example women and refugees.",
+  "sourceCn": "他帮助了其他人，例如妇女和难民。",
+  "quizDe": "der Flüchtling",
+  "quizEn": "refugee",
+  "quizCn": "难民"
+}

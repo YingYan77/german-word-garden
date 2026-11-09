@@ -1,0 +1,22 @@
+{
+  "id": "reichen-verb",
+  "word": "reichen",
+  "type": "verb",
+  "learningLabel": "tageschau",
+  "addedOn": "2026-11-09",
+  "pron": "reichen → reicht → reichte → hat gereicht · regelmässig · reichen für + Akkusativ; zu + Dativ · jemandem etwas reichen",
+  "en": "To be enough or sufficient; also to reach or extend, or to hand/pass something to someone. In your sentence, Das reicht auch nicht zum Regieren means “That is not enough to govern either”. Das is the singular subject, so the present-tense verb is reicht. Zum = zu dem; Regieren is a nominalised infinitive, written with a capital letter: das Regieren (governing). Zu takes the dative. The sentence does not specify what das refers to; that comes from the preceding text. Compare Das reicht für zwei Personen (that is enough for two people). Another meaning is jemandem etwas reichen: to pass someone something.",
+  "cn": "足够；够用；也可表示延伸、达到，或把某物递给某人。原句 Das reicht auch nicht zum Regieren 意为“那也不足以执政”。Das 是单数主语，因此现在时动词用 reicht。zum = zu dem；Regieren 是动词 regieren（执政）的名词化不定式，首字母大写：das Regieren。zu 后接第三格。das 具体指什么需要看上文。对比 Das reicht für zwei Personen（那够两个人用）。另一个用法是 jemandem etwas reichen，表示把某物递给某人。",
+  "de": "Das Geld reicht nicht für die Miete.\nDie Zeit hat nicht gereicht, um alles zu erledigen.\nKannst du mir bitte das Salz reichen?",
+  "exen": "The money is not enough to pay the rent.\nThere was not enough time to get everything done.\nCould you please pass me the salt?",
+  "excn": "这笔钱不够付房租。\n时间不够，没能把所有事情做完。\n你能把盐递给我吗？",
+  "sourceDe": "Das reicht auch nicht zum Regieren.",
+  "sourceEn": "That is not enough to govern either.",
+  "sourceCn": "那也不足以执政。",
+  "quizDe": "reichen",
+  "quizEn": "to be enough|to suffice|to be sufficient|to pass|to hand",
+  "quizCn": "足够|够用|递给",
+  "verbPresent": "er reicht",
+  "verbPast": "er reichte",
+  "verbPerfect": "er hat gereicht"
+}
