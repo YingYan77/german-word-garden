@@ -20,7 +20,7 @@ function boot(saved={},failWrites=false){
  get('#form').reset=()=>fields.forEach(k=>get('#form').elements[k].value=k==='type'?'adj':'');
  nodes['#form select']=get('#form').elements.type;
  get('#quiz-mode').value='mixed';get('#quiz-language').value='either';get('#quiz-length').value='10';
- const context={document:{querySelector:get,getElementById:id=>get('#'+id),querySelectorAll:()=>[],documentElement:{},createElement:el},localStorage:{getItem:k=>store[k]??null,setItem:(k,v)=>{if(failWrites)throw Error('quota');store[k]=v}},crypto:{randomUUID},setTimeout:()=>{},FormData:class{constructor(form){return Object.entries(form.elements).map(([k,v])=>[k,v.value])}},Blob,URL:{createObjectURL:b=>{exported=b;return 'blob:test'},revokeObjectURL(){}},window:{},confirm:()=>true};
+ const context={document:{querySelector:get,getElementById:id=>get('#'+id),querySelectorAll:()=>[],documentElement:{},createElement:el},localStorage:{getItem:k=>store[k]??null,setItem:(k,v)=>{if(failWrites)throw Error('quota');store[k]=v}},crypto:{randomUUID},setTimeout:()=>{},FormData:class{constructor(form){return Object.entries(form.elements).map(([k,v])=>[k,v.value])}},Blob,URL:{createObjectURL:b=>{exported=b;return 'blob:test'},revokeObjectURL(){}},window:{scrollY:0,addEventListener(){},scrollTo(){},matchMedia:()=>({matches:false})},confirm:()=>true};
  vm.createContext(context);vm.runInContext(code,context);
  return {get,store,run:s=>vm.runInContext(s,context),exported:()=>exported};
 }
