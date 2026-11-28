@@ -1,0 +1,19 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-16",
+  "sourceDe": "Er ist ein Verbrecher und muss ins Gefängnis.",
+  "sourceEn": "He is a criminal and must go to prison.",
+  "sourceCn": "他是个罪犯，必须入狱。",
+  "id": "gefaengnis-noun",
+  "word": "das Gefängnis",
+  "type": "noun",
+  "pron": "Plural: die Gefängnisse · Genitiv: des Gefängnisses · ins Gefängnis = in das Gefängnis · im Gefängnis = in dem Gefängnis",
+  "en": "Prison; jail. In your sentence, muss ins Gefängnis means “must go to prison”. Ins is the contraction of in das; it expresses a destination and takes the accusative. A movement verb such as gehen is understood after muss here. Compare ins Gefängnis kommen/gehen (to go to prison) with im Gefängnis sein/sitzen (to be in prison), where im = in dem and the dative expresses location. The plural doubles s: die Gefängnisse; the genitive singular is des Gefängnisses.",
+  "cn": "监狱。原句 muss ins Gefängnis 表示“必须入狱”。ins = in das，表示目的地，用第四格。这里 muss 后省略了 gehen 等表示移动的动词。对比 ins Gefängnis kommen/gehen（入狱）与 im Gefängnis sein/sitzen（在服刑；在监狱里），后者 im = in dem，用第三格表示位置。复数双写 s：die Gefängnisse；单数第二格为 des Gefängnisses。",
+  "de": "Nach dem Urteil musste er ins Gefängnis.\nSie sitzt seit zwei Jahren im Gefängnis.\nDie Stadt hat ein altes Gefängnis in ein Museum umgebaut.",
+  "exen": "After the verdict, he had to go to prison.\nShe has been in prison for two years.\nThe city converted an old prison into a museum.",
+  "excn": "判决后，他必须入狱。\n她已经服刑两年了。\n这座城市把一座旧监狱改建成了博物馆。",
+  "quizDe": "das Gefängnis",
+  "quizEn": "prison|jail",
+  "quizCn": "监狱"
+}

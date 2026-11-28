@@ -1,0 +1,19 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-16",
+  "sourceDe": "Manchmal tun Menschen anderen Menschen besondere Gewalt an, zum Beispiel betäubt der Täter das Opfer und hat dann Sex.",
+  "sourceEn": "Sometimes people inflict particular violence on others; for example, the perpetrator drugs the victim and then has sex.",
+  "sourceCn": "有时，人们会对他人施加特殊形式的暴力，例如，施害者使受害者失去知觉，随后发生性行为。",
+  "id": "taeter-noun",
+  "word": "der Täter",
+  "type": "noun",
+  "pron": "Plural: die Täter · Genitiv: des Täters · feminin: die Täterin, Plural: die Täterinnen · die Tat = act / deed",
+  "en": "Perpetrator; offender: a person who commits an offence or harmful act. In your sentence, der Täter is the nominative singular subject of betäubt and hat; das Opfer is the victim and the accusative object of betäubt. The masculine plural has the same form as the singular: der Täter / die Täter. Feminine: die Täterin / die Täterinnen. Related word: die Tat (act or deed). For someone whose responsibility has not been established, reports may use der Verdächtige (suspect) or der mutmassliche Täter (alleged perpetrator), depending on context.",
+  "cn": "作案者；施害者；犯罪行为的实施者。原句 der Täter 是第一格单数，作 betäubt 和 hat 的主语；das Opfer 是受害者，作 betäubt 的第四格宾语。阳性复数形式不变：der Täter / die Täter。阴性为 die Täterin，复数 die Täterinnen。相关词：die Tat（行为；所作之事）。责任尚未确定时，报道可根据语境使用 der Verdächtige（嫌疑人）或 der mutmassliche Täter（涉嫌作案者）。",
+  "de": "Die Polizei sucht nach dem Täter.\nDie Täterin wurde später identifiziert.\nDie Zeugin konnte den Täter genau beschreiben.",
+  "exen": "The police are looking for the perpetrator.\nThe female perpetrator was identified later.\nThe witness was able to describe the perpetrator accurately.",
+  "excn": "警方正在寻找作案者。\n这名女性作案者的身份后来得到确认。\n证人能够准确描述作案者。",
+  "quizDe": "der Täter",
+  "quizEn": "perpetrator|offender",
+  "quizCn": "作案者|施害者"
+}

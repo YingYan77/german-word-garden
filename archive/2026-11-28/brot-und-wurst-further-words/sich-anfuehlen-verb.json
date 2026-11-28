@@ -1,0 +1,22 @@
+{
+  "id": "sich-anfuehlen-verb",
+  "word": "sich anfühlen",
+  "type": "verb",
+  "pron": "sich anfühlen → fühlt sich an → fühlte sich an → hat sich angefühlt · trennbar",
+  "en": "To feel to the touch; to give a particular physical sensation. Pattern: etwas fühlt sich + adjective + an. The thing is the subject, and sich is reflexive: Das Brot fühlt sich weich an. Compare anfassen (to touch something) with sich anfühlen (to feel a certain way).",
+  "cn": "摸起来；给人某种触感。结构：etwas fühlt sich + 形容词 + an；物品是主语，sich 为反身代词。对比 anfassen（触摸某物）与 sich anfühlen（某物摸起来如何）。",
+  "de": "Der Stoff fühlt sich angenehm an.\nDie Würste haben sich komisch angefühlt.",
+  "exen": "The fabric feels pleasant to the touch.\nThe sausages felt strange to the touch.",
+  "excn": "这块布料摸起来很舒服。\n这些香肠摸起来怪怪的。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "sich anfühlen",
+  "quizEn": "feel to the touch|to feel to the touch|feel",
+  "quizCn": "摸起来|给人……触感",
+  "sourceDe": "Aber als ich sie anfasste, merkte ich, die fühlen sich aber wirklich komisch an.",
+  "sourceEn": "But when I touched them, I realised that they felt really strange.",
+  "sourceCn": "但当我摸到它们时，我发现，它们摸起来可真奇怪。",
+  "verbPresent": "er fühlt sich an",
+  "verbPast": "er fühlte sich an",
+  "verbPerfect": "er hat sich angefühlt"
+}

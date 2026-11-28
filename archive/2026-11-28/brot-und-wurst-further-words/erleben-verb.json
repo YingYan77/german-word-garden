@@ -1,0 +1,22 @@
+{
+  "id": "erleben-verb",
+  "word": "erleben",
+  "type": "verb",
+  "pron": "erleben → erlebt → erlebte → hat erlebt · nicht trennbar · etwas erleben",
+  "en": "To experience; to live through an event. Erlebten is the past-tense form used with wir, sie (plural) or Sie. In the passage, wir erlebten means “we experienced”. Inseparable er- means the participle is erlebt, without ge-.",
+  "cn": "经历；体验；亲身遇到。erlebten 为过去式，可用于 wir、复数 sie 或 Sie；原句 wir erlebten 表示“我们经历了”。er- 不可分，第二分词为 erlebt。",
+  "de": "Auf unserer Reise haben wir viel erlebt.\nWir erlebten eine grosse Enttäuschung.",
+  "exen": "We experienced a lot on our trip.\nWe experienced a great disappointment.",
+  "excn": "我们在旅途中经历了很多。\n我们经历了一次很大的失望。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "erleben",
+  "quizEn": "experience|to experience|live through",
+  "quizCn": "经历|体验|亲身遇到",
+  "sourceDe": "Insofern erlebten wir schon mal die erste Enttäuschung: Es waren keine scharfen Gerichte dabei.",
+  "sourceEn": "In that respect, we already had our first disappointment: there were no spicy dishes among them.",
+  "sourceCn": "在这一点上，我们首先就感到失望：里面没有辣菜。",
+  "verbPresent": "er erlebt",
+  "verbPast": "er erlebte",
+  "verbPerfect": "er hat erlebt"
+}

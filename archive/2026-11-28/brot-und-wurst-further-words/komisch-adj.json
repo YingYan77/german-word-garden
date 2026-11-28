@@ -1,0 +1,19 @@
+{
+  "id": "komisch-adj",
+  "word": "komisch",
+  "type": "adj",
+  "pron": "komisch → komischer → am komischsten · sich komisch anfühlen",
+  "en": "Strange; odd; also funny or amusing. Context decides which meaning applies. In sich komisch anfühlen, it describes an unusual or unpleasant texture, rather than something funny.",
+  "cn": "奇怪的；古怪的；也可表示滑稽的、好笑的，须按语境判断。原句 sich komisch anfühlen 描述触感奇怪，而非好笑。",
+  "de": "Diese Wurst fühlt sich komisch an.\nDie Szene im Film war wirklich komisch.",
+  "exen": "This sausage feels strange to the touch.\nThe scene in the film was really funny.",
+  "excn": "这根香肠摸起来怪怪的。\n电影里的那一幕真的很好笑。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "komisch",
+  "quizEn": "strange|odd|funny|amusing",
+  "quizCn": "奇怪的|古怪的|好笑的|滑稽的",
+  "sourceDe": "Aber als ich sie anfasste, merkte ich, die fühlen sich aber wirklich komisch an.",
+  "sourceEn": "But when I touched them, I realised that they felt really strange.",
+  "sourceCn": "但当我摸到它们时，我发现，它们摸起来可真奇怪。"
+}

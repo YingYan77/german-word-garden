@@ -1,0 +1,19 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-17",
+  "id": "behoerde-noun",
+  "word": "die Behörde",
+  "type": "noun",
+  "pron": "Plural: die Behörden · Genitiv/Dativ: der Behörde · Dativ Plural: den Behörden",
+  "en": "Authority; government agency; public office. Behörden is the plural of die Behörde. In the source, die Behörden is the nominative plural subject of dürfen. The modal verb dürfen expresses permission; dürfen nicht means “are not permitted to” or “must not”, not “do not have to”. Common expressions: die zuständige Behörde (the responsible authority), sich an eine Behörde wenden (to contact an authority).",
+  "cn": "政府部门；行政机关；主管机构。Behörden 是 die Behörde 的复数。来源中 die Behörden 是第一格复数，作 dürfen 的主语。情态动词 dürfen 表示许可；dürfen nicht 表示“不允许；不得”，不是“不必”。常见表达：die zuständige Behörde（主管部门），sich an eine Behörde wenden（向有关部门寻求帮助或联系）。",
+  "de": "Die zuständige Behörde prüft den Antrag.\nBitte wenden Sie sich an die Behörde.\nDie Behörden haben neue Informationen veröffentlicht.",
+  "exen": "The responsible authority examines the application.\nPlease contact the authority.\nThe authorities have published new information.",
+  "excn": "主管部门审核申请。\n请联系有关部门。\n有关部门公布了新信息。",
+  "quizDe": "die Behörde",
+  "quizEn": "authority|government agency|public office",
+  "quizCn": "政府部门|行政机关|主管机构",
+  "sourceDe": "Das heisst, die Behörden dürfen nicht gegen ihn ermitteln.",
+  "sourceEn": "That means the authorities are not permitted to investigate him.",
+  "sourceCn": "这意味着有关部门不得对他展开调查。"
+}

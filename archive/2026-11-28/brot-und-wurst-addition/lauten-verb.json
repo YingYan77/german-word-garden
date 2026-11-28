@@ -1,0 +1,22 @@
+{
+  "id": "lauten-verb",
+  "word": "lauten",
+  "type": "verb",
+  "pron": "lauten → er lautet → er lautete → er hat gelautet · nicht trennbar · Wie lautet …?",
+  "en": "To read; to be worded; to be (when asking for the exact wording or content). Wie lautet die Antwort? means “What is the answer?” So lautet eine Redewendung means “That is how a saying goes”. Usually used with a statement, rule, title, answer or similar content.",
+  "cn": "内容是；表述为；（文字）写作。用于询问或说明准确内容：Wie lautet die Antwort?（答案是什么？）。so lautet eine Redewendung 表示“一句俗语是这样说的”。",
+  "de": "Wie lautet Ihre Adresse?\nDie Regel lautet: Hier darf man nicht rauchen.",
+  "exen": "What is your address?\nThe rule is: smoking is not allowed here.",
+  "excn": "您的地址是什么？\n规定是：这里不准吸烟。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "lauten",
+  "quizEn": "be worded|to be worded|read|to read",
+  "quizCn": "表述为|内容是|写作",
+  "sourceDe": "„Alles hat ein Ende, nur die Wurst hat zwei“ so lautet eine deutsche Redewendung.",
+  "sourceEn": "“Everything has an end; only a sausage has two” is how a German saying goes.",
+  "sourceCn": "德国有句俗语说：“万物都有尽头，唯有香肠有两头。”",
+  "verbPresent": "er lautet",
+  "verbPast": "er lautete",
+  "verbPerfect": "er hat gelautet"
+}

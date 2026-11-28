@@ -1,0 +1,19 @@
+{
+  "id": "schlicht-adj",
+  "word": "schlicht",
+  "type": "adj",
+  "pron": "schlicht → schlichter → am schlichtesten · schlicht begeistert; ein schlichtes Kleid",
+  "en": "Simple; plain; unadorned. Used adverbially for emphasis, it can mean “simply” or “just”: schlicht begeistert means “simply delighted”. It does not mean “plain” in that phrase.",
+  "cn": "简朴的；朴素的。作状语时可用于强调，表示“简直、就是”。schlicht begeistert 表示“简直太喜欢了”，此处不译为“朴素”。",
+  "de": "Sie trägt ein schlichtes schwarzes Kleid.\nWir waren von dem Essen schlicht begeistert.",
+  "exen": "She is wearing a simple black dress.\nWe were simply delighted with the food.",
+  "excn": "她穿着一条简洁的黑色连衣裙。\n我们简直对这些食物赞不绝口。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "schlicht",
+  "quizEn": "simple|plain|simply",
+  "quizCn": "简朴的|朴素的|简直",
+  "sourceDe": "Wir waren schlicht begeistert.",
+  "sourceEn": "We were simply delighted.",
+  "sourceCn": "我们简直赞不绝口。"
+}

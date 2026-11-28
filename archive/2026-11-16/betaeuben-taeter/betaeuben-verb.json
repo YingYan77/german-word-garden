@@ -1,0 +1,22 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-16",
+  "sourceDe": "Manchmal tun Menschen anderen Menschen besondere Gewalt an, zum Beispiel betäubt der Täter das Opfer und hat dann Sex.",
+  "sourceEn": "Sometimes people inflict particular violence on others; for example, the perpetrator drugs the victim and then has sex.",
+  "sourceCn": "有时，人们会对他人施加特殊形式的暴力，例如，施害者使受害者失去知觉，随后发生性行为。",
+  "id": "betaeuben-verb",
+  "word": "betäuben",
+  "type": "verb",
+  "pron": "betäuben → betäubt → betäubte → hat betäubt · regelmässig, nicht trennbar · jemanden (Akkusativ) betäuben",
+  "en": "To anaesthetise; to numb; to drug or incapacitate someone; also to stun. In your sentence, betäubt is present tense, third-person singular, with der Täter as its subject and das Opfer as its accusative object. It is not a past participle here, although the participle has the same spelling: hat betäubt. The prefix be- is inseparable, so no ge- is added. In the supplied context, it describes incapacitating a victim in connection with sexual violence. Medical use can instead mean providing anaesthesia or numbing a part of the body.",
+  "cn": "使麻醉；使失去知觉；使麻木；使震惊。原句 betäubt 是第三人称单数现在时，主语为 der Täter，第四格宾语为 das Opfer。这里不是第二分词，不过第二分词的拼写也一样：hat betäubt。前缀 be- 不可分，因此第二分词不加 ge-。在来源的性暴力语境中，指使受害者失去知觉或反抗能力；在医疗语境中，则可表示进行麻醉或使身体某部位失去感觉。",
+  "de": "Die Ärztin betäubt die Stelle vor der Behandlung.\nDer Zahnarzt hat den Zahn betäubt.\nDie Nachricht hat sie wie betäubt zurückgelassen.",
+  "exen": "The doctor numbs the area before treatment.\nThe dentist has anaesthetised the tooth.\nThe news left her feeling stunned.",
+  "excn": "医生在治疗前对该部位进行局部麻醉。\n牙医已经给那颗牙作了麻醉。\n这个消息让她惊得发懵。",
+  "quizDe": "betäuben",
+  "quizEn": "to anaesthetise|to anesthetize|to numb|to drug|to incapacitate|to stun",
+  "quizCn": "使麻醉|使失去知觉|使麻木|使震惊",
+  "verbPresent": "er betäubt",
+  "verbPast": "er betäubte",
+  "verbPerfect": "er hat betäubt"
+}

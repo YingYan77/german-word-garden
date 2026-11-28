@@ -1,0 +1,19 @@
+{
+  "id": "geschmack-noun",
+  "word": "der Geschmack",
+  "type": "noun",
+  "pron": "meist Singular · Genitiv: des Geschmacks · einen … Geschmack haben · nach meinem Geschmack",
+  "en": "Taste; flavour; also personal preference or taste. Einen süsslichen Geschmack haben means “to have a slightly sweet taste”. Nach meinem Geschmack means “to my taste”. Usually singular; for different flavours, use Geschmacksrichtungen.",
+  "cn": "味道；风味；个人口味或审美。einen süsslichen Geschmack haben 表示“略带甜味”；nach meinem Geschmack 表示“合我的口味”。通常用单数，不同风味常说 Geschmacksrichtungen。",
+  "de": "Das Brot hat einen leicht süssen Geschmack.\nDas Gericht ist ganz nach meinem Geschmack.",
+  "exen": "The bread has a slightly sweet taste.\nThe dish is exactly to my taste.",
+  "excn": "这种面包略带甜味。\n这道菜完全合我的口味。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "der Geschmack",
+  "quizEn": "taste|flavour|flavor|personal preference",
+  "quizCn": "味道|风味|口味|审美",
+  "sourceDe": "Das Pumpernickelbrot war uns zu hart und hatte einen nichtssagenden Geschmack.",
+  "sourceEn": "The pumpernickel was too hard for us and had an unremarkable taste.",
+  "sourceCn": "裸麦黑面包对我们来说太硬，而且味道平淡无奇。"
+}

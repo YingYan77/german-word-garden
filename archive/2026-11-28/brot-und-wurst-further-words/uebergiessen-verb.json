@@ -1,0 +1,22 @@
+{
+  "id": "uebergiessen-verb",
+  "word": "übergiessen",
+  "type": "verb",
+  "pron": "übergiessen → übergiesst → übergoss → hat übergossen · nicht trennbar · etwas mit etwas (Dativ) übergiessen · DE: übergießen",
+  "en": "To pour a liquid over something; to cover or scald with liquid. In this sense, über- is inseparable: übergossen, without ge- at the beginning. Pattern: etwas (accusative) mit etwas (dative) übergiessen. Swiss ss spelling; in Germany: übergießen.",
+  "cn": "将液体浇在……上；用液体淋、烫。此义中 über- 不可分，第二分词为 übergossen。结构：etwas（第四格）mit etwas（第三格）übergiessen。瑞士拼写用 ss，德国写作 übergießen。",
+  "de": "Sie übergiesst die Wurst mit Tomatensauce.\nÜbergiessen Sie die Teeblätter mit heissem Wasser.",
+  "exen": "She pours tomato sauce over the sausage.\nPour hot water over the tea leaves.",
+  "excn": "她把番茄酱浇在香肠上。\n请把热水倒在茶叶上。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "übergiessen",
+  "quizEn": "pour over|to pour over|cover with liquid",
+  "quizCn": "浇在……上|淋上|浇上",
+  "sourceDe": "Die Wurst wird in Stücke geschnitten, mit einer Tomatensauce übergossen und mit Currypulver bestreut.",
+  "sourceEn": "The sausage is cut into pieces, covered with tomato sauce and sprinkled with curry powder.",
+  "sourceCn": "香肠被切成小块，浇上番茄酱，再撒上咖喱粉。",
+  "verbPresent": "er übergiesst",
+  "verbPast": "er übergoss",
+  "verbPerfect": "er hat übergossen"
+}

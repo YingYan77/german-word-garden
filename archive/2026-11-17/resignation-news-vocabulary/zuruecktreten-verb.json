@@ -1,0 +1,22 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-17",
+  "id": "zuruecktreten-verb",
+  "word": "zurücktreten",
+  "type": "verb",
+  "pron": "zurücktreten → tritt zurück → trat zurück → ist zurückgetreten · stark, trennbar · der Rücktritt",
+  "en": "To resign; to step down; also to step back physically. In the source, zurücktritt is the present tense, third-person singular. Because wenn introduces a subordinate clause, the verb goes at the end and stays together: wenn er zurücktritt. In a main clause, it separates: Er tritt zurück. The perfect uses sein: er ist zurückgetreten. Distinguish the verb zurücktreten from the noun der Rücktritt (resignation).",
+  "cn": "辞职；卸任；也可表示身体向后退。来源中 zurücktritt 是第三人称单数现在时。wenn 引导从句，动词合写并放在句末：wenn er zurücktritt。主句中则分开：Er tritt zurück.（他辞职。）完成时用 sein：er ist zurückgetreten。注意区分动词 zurücktreten 与名词 der Rücktritt（辞职）。",
+  "de": "Die Vorsitzende tritt von ihrem Amt zurück.\nDer Minister ist gestern zurückgetreten.\nBitte treten Sie einen Schritt zurück.",
+  "exen": "The chairwoman resigns from her office.\nThe minister resigned yesterday.\nPlease take a step back.",
+  "excn": "这位女主席辞去职务。\n这位部长昨天辞职了。\n请您向后退一步。",
+  "quizDe": "zurücktreten",
+  "quizEn": "to resign|to step down|to step back",
+  "quizCn": "辞职|卸任|向后退",
+  "verbPresent": "er tritt zurück",
+  "verbPast": "er trat zurück",
+  "verbPerfect": "er ist zurückgetreten",
+  "sourceDe": "Wenn Penya zurücktritt, dann könnte er Immunität bekommen.",
+  "sourceEn": "If Penya resigns, he could obtain immunity.",
+  "sourceCn": "如果 Penya 辞职，他可能获得豁免权。"
+}

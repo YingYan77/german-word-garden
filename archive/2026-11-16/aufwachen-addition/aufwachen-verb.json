@@ -1,0 +1,22 @@
+{
+  "id": "aufwachen-verb",
+  "word": "aufwachen",
+  "type": "verb",
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-16",
+  "pron": "aufwachen → wacht auf → wachte auf → ist aufgewacht · regelmässig, trennbar · Perfekt mit sein · jemanden wecken = to wake someone up",
+  "en": "To wake up; to become awake. A separable verb: Ich wache auf. After a modal verb, the infinitive stays together: Ich kann nicht aufwachen. The perfect uses sein: ist aufgewacht. In your sentence, Aufwachen is a nominalised infinitive functioning as the subject of geht, so it is capitalised: das Aufwachen (waking up). Aufwachen geht nicht is a colloquial way of saying that waking up is not possible in the situation described. The source compares being sedated or anaesthetised to sleep; it is a simplified comparison. Distinguish aufwachen (to wake up oneself) from jemanden wecken (to wake someone else up).",
+  "cn": "醒来；苏醒。可分动词：Ich wache auf.（我醒来。）情态动词后，不定式合写：Ich kann nicht aufwachen.（我无法醒来。）现在完成时用 sein：ist aufgewacht。原句 Aufwachen 是名词化不定式，作 geht 的主语，因此首字母大写：das Aufwachen（醒来）。Aufwachen geht nicht 是口语表达，表示所描述情况下无法醒来。来源将被镇静或麻醉的状态比作睡眠，是简化的说法。注意区分 aufwachen（自己醒来）与 jemanden wecken（把别人叫醒）。",
+  "de": "Ich wache jeden Morgen um sieben Uhr auf.\nSie ist mitten in der Nacht aufgewacht.\nEr möchte morgen früh aufwachen.",
+  "exen": "I wake up at seven every morning.\nShe woke up in the middle of the night.\nHe would like to wake up early tomorrow.",
+  "excn": "我每天早上七点醒来。\n她半夜醒了。\n他想明天早点醒来。",
+  "sourceDe": "Betäubung ist wie Schlafen, aber Aufwachen geht nicht.",
+  "sourceEn": "Being sedated is like sleeping, but waking up is not possible.",
+  "sourceCn": "被麻醉就像睡着了一样，但无法醒来。",
+  "quizDe": "aufwachen",
+  "quizEn": "to wake up|to become awake",
+  "quizCn": "醒来|苏醒",
+  "verbPresent": "er wacht auf",
+  "verbPast": "er wachte auf",
+  "verbPerfect": "er ist aufgewacht"
+}

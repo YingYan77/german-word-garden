@@ -1,0 +1,22 @@
+{
+  "id": "hinzufuegen-verb",
+  "word": "hinzufügen",
+  "type": "verb",
+  "pron": "hinzufügen → fügt hinzu → fügte hinzu → hat hinzugefügt · trennbar · etwas zu etwas (Dativ) hinzufügen",
+  "en": "To add something; to add a comment. Hinzugefügt is the past participle. In kein Zucker hinzugefügt wird, wird + participle is passive: no sugar is added. The separable prefix is hinzu-.",
+  "cn": "添加；补充说明。hinzugefügt 是第二分词。kein Zucker hinzugefügt wird 是被动结构，表示“不添加糖”。hinzu- 为可分前缀；zu 后接第三格。",
+  "de": "Fügen Sie etwas Salz zur Suppe hinzu.\nSie hat noch eine wichtige Information hinzugefügt.",
+  "exen": "Add a little salt to the soup.\nShe added another important piece of information.",
+  "excn": "请往汤里加一点盐。\n她又补充了一条重要信息。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "hinzufügen",
+  "quizEn": "add|to add",
+  "quizCn": "添加|补充",
+  "sourceDe": "Das Brot hat einen süßlichen Geschmack, obwohl kein Zucker hinzugefügt wird.",
+  "sourceEn": "The bread has a slightly sweet taste, although no sugar is added.",
+  "sourceCn": "这种面包带有微甜的味道，尽管没有添加糖。",
+  "verbPresent": "er fügt hinzu",
+  "verbPast": "er fügte hinzu",
+  "verbPerfect": "er hat hinzugefügt"
+}

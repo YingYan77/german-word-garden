@@ -1,0 +1,19 @@
+{
+  "id": "gesetz-noun",
+  "word": "das Gesetz",
+  "type": "noun",
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-16",
+  "pron": "Plural: die Gesetze · Genitiv: des Gesetzes · Dativ Plural: den Gesetzen · ein Gesetz beschliessen / verabschieden",
+  "en": "Law; statute: a rule formally established by a state or its legislature. In your sentence, jedes Gesetz is the accusative singular object of unterschreiben. Gesetz is neuter, so the form is jedes, with -es, in both nominative and accusative singular. Muss is the modal verb; unterschreiben is the infinitive at the end. Useful expressions: ein Gesetz beschliessen or verabschieden (to pass a law), gegen ein Gesetz verstossen (to break a law), ein Gesetz tritt in Kraft (a law comes into force). Related adjective: gesetzlich (statutory; prescribed by law).",
+  "cn": "法律；法令：由国家或立法机构正式制定的规则。原句 jedes Gesetz 是 unterschreiben（签署）的单数第四格宾语。Gesetz 是中性名词，因此单数第一格和第四格都用 jedes，词尾为 -es。muss 是情态动词，动词原形 unterschreiben 位于句末。常见表达：ein Gesetz beschliessen / verabschieden（通过一项法律），gegen ein Gesetz verstossen（违反法律），ein Gesetz tritt in Kraft（一项法律生效）。相关形容词：gesetzlich（法律规定的；法定的）。",
+  "de": "Das Parlament hat ein neues Gesetz verabschiedet.\nDas Gesetz tritt am ersten Januar in Kraft.\nAlle müssen sich an die Gesetze halten.",
+  "exen": "Parliament has passed a new law.\nThe law comes into force on the first of January.\nEveryone must obey the laws.",
+  "excn": "议会通过了一项新法律。\n这项法律于一月一日生效。\n所有人都必须遵守法律。",
+  "sourceDe": "Der Bundespräsident muss jedes Gesetz in Deutschland unterschreiben.",
+  "sourceEn": "The Federal President must sign every law in Germany.",
+  "sourceCn": "联邦总统必须签署德国的每一项法律。",
+  "quizDe": "das Gesetz",
+  "quizEn": "law|statute",
+  "quizCn": "法律|法令"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "liegen-an-verb",
+  "word": "liegen an",
+  "type": "verb",
+  "pron": "liegen an + Dativ → liegt an → lag an → hat an … gelegen · Das liegt daran, dass …",
+  "en": "To be due to; to be caused by. Das liegt an … introduces a cause, rather than a physical location. Use an + dative. Before a dass-clause, use daran: Das liegt daran, dass …",
+  "cn": "原因在于；是由……造成的。这里不是表示位置。an 后接第三格；后接 dass 从句时常用 Das liegt daran, dass …（原因在于……）。",
+  "de": "Die Verspätung liegt am schlechten Wetter.\nDas liegt daran, dass wir zu wenig Zeit haben.",
+  "exen": "The delay is due to the bad weather.\nThat is because we have too little time.",
+  "excn": "延误是因为天气不好。\n这是因为我们的时间太少。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "liegen an",
+  "quizEn": "be due to|to be due to|be caused by",
+  "quizCn": "原因在于|由于|是由……造成的",
+  "sourceDe": "Dass es so viele Sorten gibt, liegt an den unterschiedlichen Regionen und Traditionen Deutschlands sowie am Austausch mit den Nachbarländern.",
+  "sourceEn": "The fact that there are so many varieties is due to Germany’s different regions and traditions, as well as exchange with neighbouring countries.",
+  "sourceCn": "面包种类如此丰富，是因为德国各地区及其传统存在差异，也因为它与邻国之间的交流。",
+  "verbPresent": "er liegt an",
+  "verbPast": "er lag an",
+  "verbPerfect": "er hat an … gelegen"
+}

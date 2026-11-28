@@ -1,0 +1,22 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-17",
+  "id": "rausschmeissen-verb",
+  "word": "rausschmeissen",
+  "type": "verb",
+  "pron": "rausschmeissen → schmeisst raus → schmiss raus → hat rausgeschmissen · trennbar, umgangssprachlich · Deutschland/Österreich: rausschmeißen",
+  "en": "To throw or kick out; to fire or dismiss someone. A colloquial separable verb; formal alternatives depend on context: entlassen (dismiss), aus dem Amt entfernen (remove from office). In your source, den Präsidenten is the accusative object; Präsident is a weak masculine noun: der Präsident → den Präsidenten. After wollen, rausschmeissen is an infinitive without zu and stays together. Swiss spelling uses ss; German/Austrian spelling uses ß in rausschmeißen and schmeißt.",
+  "cn": "赶出去；开除；撤职。口语可分动词；正式表达可依语境用 entlassen（解雇）或 aus dem Amt entfernen（免职）。来源中 den Präsidenten 是第四格宾语；Präsident 为阳性弱变化名词：der Präsident → den Präsidenten。情态动词 wollen 后用不带 zu 的不定式，rausschmeissen 合写。瑞士写法用 ss；德国和奥地利在 rausschmeißen、schmeißt 中用 ß。",
+  "de": "Die Firma hat ihn rausgeschmissen.\nDer Wirt schmeisst den störenden Gast raus.\nSie wollen ihn aus dem Verein rausschmeissen.",
+  "exen": "The company fired him.\nThe landlord throws the disruptive guest out.\nThey want to kick him out of the club.",
+  "excn": "公司把他开除了。\n店主把扰乱秩序的客人赶了出去。\n他们想把他逐出协会。",
+  "quizDe": "rausschmeissen",
+  "quizEn": "to throw out|to kick out|to fire|to dismiss",
+  "quizCn": "赶出去|开除|撤职",
+  "verbPresent": "er schmeisst raus",
+  "verbPast": "er schmiss raus",
+  "verbPerfect": "er hat rausgeschmissen",
+  "sourceDe": "Wir wollen den Präsidenten lieber selbst rausschmeissen.",
+  "sourceEn": "We would rather remove the president ourselves.",
+  "sourceCn": "我们宁愿亲自把总统赶下台。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "haeufig-adj",
+  "word": "häufig",
+  "type": "adj",
+  "pron": "häufig → häufiger → am häufigsten · häufige Fehler; häufig vorkommen",
+  "en": "Frequent; often (when used adverbially). Am häufigsten means “most often”; häufiger means “more often”. Häufig describes how often something happens; meistens means “usually” or “most of the time”.",
+  "cn": "频繁的；经常。可作形容词或状语。häufiger 表示“更常”，am häufigsten 表示“最常”。häufig 强调发生频率，meistens 表示“通常、大多数时候”。",
+  "de": "Dieser Fehler kommt häufig vor.\nWelche Brotsorte wird am häufigsten gekauft?",
+  "exen": "This mistake occurs frequently.\nWhich variety of bread is bought most often?",
+  "excn": "这个错误经常出现。\n哪种面包最常被购买？",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "häufig",
+  "quizEn": "frequent|frequently|often",
+  "quizCn": "频繁的|经常|常常",
+  "sourceDe": "Am häufigsten wird in Deutschland aber Mischbrot gegessen.",
+  "sourceEn": "However, mixed-flour bread is eaten most often in Germany.",
+  "sourceCn": "不过，德国人吃得最多的还是混合面粉面包。"
+}

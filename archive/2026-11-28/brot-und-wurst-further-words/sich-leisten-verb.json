@@ -1,0 +1,22 @@
+{
+  "id": "sich-leisten-verb",
+  "word": "sich leisten",
+  "type": "verb",
+  "pron": "sich (Dativ) etwas (Akkusativ) leisten → leistet sich → leistete sich → hat sich geleistet",
+  "en": "To afford something; to treat oneself to something. Often used with können: sich etwas leisten können. The reflexive pronoun is dative: ich kann mir … leisten. Compare einen Fehler leisten: sich einen Fehler leisten means to make a mistake one can ill afford.",
+  "cn": "负担得起；花钱享受某物。常用 sich etwas leisten können。反身代词为第三格：ich kann mir … leisten。另有 sich einen Fehler leisten（犯下不该犯的错误）。",
+  "de": "Ich kann mir dieses Auto nicht leisten.\nWir haben uns ein gutes Abendessen geleistet.",
+  "exen": "I cannot afford this car.\nWe treated ourselves to a good dinner.",
+  "excn": "我买不起这辆车。\n我们犒劳自己，吃了一顿丰盛的晚餐。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "sich leisten",
+  "quizEn": "afford|to afford|treat oneself",
+  "quizCn": "负担得起|买得起|犒劳自己",
+  "sourceDe": "Arme Leute konnten sich nur dunkles Brot leisten.",
+  "sourceEn": "Poor people could only afford dark bread.",
+  "sourceCn": "穷人只能买得起深色面包。",
+  "verbPresent": "er leistet sich",
+  "verbPast": "er leistete sich",
+  "verbPerfect": "er hat sich geleistet"
+}

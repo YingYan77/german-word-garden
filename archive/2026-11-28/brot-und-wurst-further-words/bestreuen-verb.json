@@ -1,0 +1,22 @@
+{
+  "id": "bestreuen-verb",
+  "word": "bestreuen",
+  "type": "verb",
+  "pron": "bestreuen → bestreut → bestreute → hat bestreut · etwas mit + Dativ bestreuen",
+  "en": "To sprinkle something with a powder, small pieces or herbs. The prefix be- is inseparable; the participle is bestreut.",
+  "cn": "在……上撒上粉末、碎屑或香草。结构：etwas mit etwas bestreuen；mit 后接第三格。be- 不可分，第二分词不加 ge-。",
+  "de": "Er bestreut die Wurst mit Currypulver.\nWir haben den Kuchen mit Zucker bestreut.",
+  "exen": "He sprinkles curry powder over the sausage.\nWe sprinkled sugar over the cake.",
+  "excn": "他在香肠上撒上咖喱粉。\n我们在蛋糕上撒了糖。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "bestreuen",
+  "quizEn": "sprinkle with|to sprinkle with|sprinkle",
+  "quizCn": "撒上|在……上撒",
+  "sourceDe": "Die Wurst wird in Stücke geschnitten, mit einer Tomatensauce übergossen und mit Currypulver bestreut.",
+  "sourceEn": "The sausage is cut into pieces, covered with tomato sauce and sprinkled with curry powder.",
+  "sourceCn": "香肠被切成小块，浇上番茄酱，再撒上咖喱粉。",
+  "verbPresent": "er bestreut",
+  "verbPast": "er bestreute",
+  "verbPerfect": "er hat bestreut"
+}

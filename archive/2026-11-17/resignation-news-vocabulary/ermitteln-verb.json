@@ -1,0 +1,22 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-17",
+  "id": "ermitteln-verb",
+  "word": "ermitteln",
+  "type": "verb",
+  "pron": "ermitteln → ermittelt → ermittelte → hat ermittelt · regelmässig, nicht trennbar · gegen + Akkusativ ermitteln; etwas ermitteln",
+  "en": "To investigate; to determine, establish or ascertain a fact. Gegen jemanden ermitteln means to investigate someone, with gegen + accusative: gegen ihn. In the source, ermitteln is the infinitive after dürfen and goes at the end without zu. The prefix er- is inseparable; the participle is ermittelt, without ge-. Compare Die Polizei ermittelt gegen ihn (investigates him) with Die Polizei ermittelt die Ursache (establishes the cause). Related noun: die Ermittlung; plural die Ermittlungen (investigation/inquiries).",
+  "cn": "调查；查明；确定事实。gegen jemanden ermitteln 表示对某人展开调查，gegen 后接第四格：gegen ihn。来源中 ermitteln 是 dürfen 后不带 zu 的动词原形，放在句末。前缀 er- 不可分；第二分词 ermittelt 不加 ge-。对比 Die Polizei ermittelt gegen ihn（警方对他展开调查）与 Die Polizei ermittelt die Ursache（警方查明原因）。相关名词：die Ermittlung，复数 die Ermittlungen（调查）。",
+  "de": "Die Polizei ermittelt gegen einen Verdächtigen.\nDie Fachleute haben die Ursache ermittelt.\nWir müssen zuerst die genauen Kosten ermitteln.",
+  "exen": "The police are investigating a suspect.\nThe specialists have established the cause.\nWe must first determine the exact costs.",
+  "excn": "警方正在调查一名嫌疑人。\n专家们已经查明原因。\n我们必须先确定确切费用。",
+  "quizDe": "ermitteln",
+  "quizEn": "to investigate|to determine|to establish|to ascertain",
+  "quizCn": "调查|查明|确定",
+  "verbPresent": "er ermittelt",
+  "verbPast": "er ermittelte",
+  "verbPerfect": "er hat ermittelt",
+  "sourceDe": "Das heisst, die Behörden dürfen nicht gegen ihn ermitteln.",
+  "sourceEn": "That means the authorities are not permitted to investigate him.",
+  "sourceCn": "这意味着有关部门不得对他展开调查。"
+}

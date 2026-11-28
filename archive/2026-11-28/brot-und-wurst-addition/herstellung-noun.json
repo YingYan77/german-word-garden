@@ -1,0 +1,19 @@
+{
+  "id": "herstellung-noun",
+  "word": "die Herstellung",
+  "type": "noun",
+  "pron": "meist Singular · die Herstellung von + Dativ · herstellen → stellt her → stellte her → hat hergestellt",
+  "en": "Production; manufacture; making. Usually singular when referring to the production process. Die Herstellung von etwas means the production of something. Wurstherstellung is a compound meaning sausage production.",
+  "cn": "制作；生产；制造。表示生产过程时通常用单数。die Herstellung von etwas 表示某物的制作，von 后接第三格。Wurstherstellung 是复合词，意为香肠制作。相关可分动词：herstellen。",
+  "de": "Die Herstellung dieses Brotes dauert viele Stunden.\nFür die Herstellung von Käse braucht man Milch.",
+  "exen": "Making this bread takes many hours.\nMilk is needed to make cheese.",
+  "excn": "制作这种面包需要很多小时。\n制作奶酪需要牛奶。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "die Herstellung",
+  "quizEn": "production|manufacture|making",
+  "quizCn": "制作|生产|制造",
+  "sourceDe": "Die Wurstherstellung in Deutschland hat eine lange Tradition.",
+  "sourceEn": "Sausage making has a long tradition in Germany.",
+  "sourceCn": "德国的香肠制作历史悠久。"
+}

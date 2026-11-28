@@ -1,0 +1,22 @@
+{
+  "id": "anfassen-verb",
+  "word": "anfassen",
+  "type": "verb",
+  "pron": "anfassen → fasst an → fasste an → hat angefasst · trennbar · jemanden/etwas anfassen",
+  "en": "To touch; to handle. Takes an accusative object. In anfasste, the separable prefix stays attached because the verb is at the end of an als-clause. In a main clause: ich fasste sie an.",
+  "cn": "触摸；碰；拿。后接第四格宾语。原句 anfasste 位于 als 从句末，可分前缀与动词连写；主句则为 ich fasste sie an。",
+  "de": "Bitte fassen Sie die heisse Pfanne nicht an.\nAls ich den Stoff anfasste, merkte ich, wie weich er war.",
+  "exen": "Please do not touch the hot frying pan.\nWhen I touched the fabric, I noticed how soft it was.",
+  "excn": "请不要碰烫的平底锅。\n当我摸到布料时，发现它非常柔软。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "anfassen",
+  "quizEn": "touch|to touch|handle",
+  "quizCn": "触摸|碰|拿",
+  "sourceDe": "Aber als ich sie anfasste, merkte ich, die fühlen sich aber wirklich komisch an.",
+  "sourceEn": "But when I touched them, I realised that they felt really strange.",
+  "sourceCn": "但当我摸到它们时，我发现，它们摸起来可真奇怪。",
+  "verbPresent": "er fasst an",
+  "verbPast": "er fasste an",
+  "verbPerfect": "er hat angefasst"
+}

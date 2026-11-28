@@ -1,0 +1,22 @@
+{
+  "id": "sich-erinnern-verb",
+  "word": "sich erinnern",
+  "type": "verb",
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-17",
+  "pron": "sich erinnern → erinnert sich → erinnerte sich → hat sich erinnert · sich an + Akkusativ erinnern · jemanden an etwas erinnern",
+  "en": "To remember; to recall. The reflexive pattern is sich an jemanden/etwas erinnern, with an + accusative. In the source, die Opfer is the plural subject, sich is the reflexive pronoun, and erinnern is an infinitive after können, without zu. Nicht mehr means “no longer”. An explicit object is optional when the context makes clear what is remembered. Compare reflexive Ich erinnere mich an den Tag (I remember the day) with transitive Das Foto erinnert mich an den Tag (the photo reminds me of the day). The prefix er- is inseparable; the participle is erinnert, without ge-.",
+  "cn": "记得；回想起。反身结构为 sich an jemanden/etwas erinnern，an 后接第四格。来源句 die Opfer 是复数主语，sich 为反身代词；erinnern 是 können 后不带 zu 的动词原形。nicht mehr 表示“不再”。语境清楚时，可以不说出具体记得什么。对比反身形式 Ich erinnere mich an den Tag（我记得那一天）与带宾语的形式 Das Foto erinnert mich an den Tag（这张照片让我想起那一天）。前缀 er- 不可分，第二分词为 erinnert，不加 ge-。",
+  "de": "Ich erinnere mich an unseren ersten Ausflug.\nSie hat sich plötzlich an seinen Namen erinnert.\nKannst du mich bitte an den Termin erinnern?",
+  "exen": "I remember our first outing.\nShe suddenly remembered his name.\nCould you please remind me of the appointment?",
+  "excn": "我记得我们第一次出游。\n她突然想起了他的名字。\n你能提醒我别忘了那个约定吗？",
+  "sourceDe": "Oft können sich die Opfer nicht mehr erinnern.",
+  "sourceEn": "Often, the victims can no longer remember.",
+  "sourceCn": "受害者常常已无法回忆起来。",
+  "quizDe": "sich erinnern",
+  "quizEn": "to remember|to recall",
+  "quizCn": "记得|回想起|想起",
+  "verbPresent": "er erinnert sich",
+  "verbPast": "er erinnerte sich",
+  "verbPerfect": "er hat sich erinnert"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sauer-adj",
+  "word": "sauer",
+  "type": "adj",
+  "pron": "sauer → saurer → am sauersten · sauer auf + Akkusativ sein",
+  "en": "Sour (taste); annoyed or angry (informal). In the source, sauer describes someone who is annoyed, not a sour flavour. Sauer auf jemanden sein means to be angry with someone.",
+  "cn": "酸的；（口语）生气的、恼火的。原句形容人生气，不是食物酸。sauer auf jemanden sein 表示生某人的气，auf 后接第四格。",
+  "de": "Die Zitrone schmeckt sauer.\nSie ist sauer auf mich, weil ich zu spät gekommen bin.",
+  "exen": "The lemon tastes sour.\nShe is angry with me because I arrived late.",
+  "excn": "柠檬吃起来很酸。\n她生我的气，因为我迟到了。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "sauer",
+  "quizEn": "sour|annoyed|angry",
+  "quizCn": "酸的|生气的|恼火的",
+  "sourceDe": "Wenn jemand sauer ist, nennt man ihn eine „beleidigte Leberwurst“.",
+  "sourceEn": "When someone is upset, people call them a “sulky liver sausage”.",
+  "sourceCn": "当某人生气、闹情绪时，人们就称他为“受了委屈的肝肠”（爱赌气的人）。"
+}

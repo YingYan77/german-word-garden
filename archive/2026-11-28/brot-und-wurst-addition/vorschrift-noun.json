@@ -1,0 +1,19 @@
+{
+  "id": "vorschrift-noun",
+  "word": "die Vorschrift",
+  "type": "noun",
+  "pron": "Plural: die Vorschriften · Vorschriften beachten / einhalten",
+  "en": "Regulation; rule; official instruction. Vorschriften is the plural. Common phrases: Vorschriften beachten or einhalten (to follow or comply with regulations), gegen eine Vorschrift verstossen (to break a regulation; German spelling: verstoßen).",
+  "cn": "规定；规章；指令。Vorschriften 是复数。常用搭配：Vorschriften beachten / einhalten（遵守规定）；gegen eine Vorschrift verstossen（违反规定；德国拼写为 verstoßen）。",
+  "de": "Bitte beachten Sie die Vorschriften zur Sicherheit.\nFür die Herstellung von Lebensmitteln gelten strenge Vorschriften.",
+  "exen": "Please follow the safety regulations.\nStrict regulations apply to food production.",
+  "excn": "请遵守安全规定。\n食品生产须遵守严格规定。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "die Vorschrift",
+  "quizEn": "regulation|rule|official instruction",
+  "quizCn": "规定|规章|指令",
+  "sourceDe": "Bereits im Mittelalter gab es Vorschriften, mit welchen Zutaten man bestimmte Würste herstellen durfte.",
+  "sourceEn": "As early as the Middle Ages, there were rules about which ingredients could be used to make particular sausages.",
+  "sourceCn": "早在中世纪，就有规定说明制作特定香肠可以使用哪些原料。"
+}

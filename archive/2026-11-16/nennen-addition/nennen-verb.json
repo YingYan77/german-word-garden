@@ -1,0 +1,22 @@
+{
+  "id": "nennen-verb",
+  "word": "nennen",
+  "type": "verb",
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-16",
+  "pron": "nennen → nennt → nannte → hat genannt · gemischtes Verb · jemanden/etwas (Akkusativ) … nennen; einen Namen nennen",
+  "en": "To call or name someone or something; to mention or state a name, reason or example. Nennt is present tense, third-person singular. In your sentence, man is the subject, so the verb is singular nennt even though die Mitglieder is plural. Die Mitglieder von der Gruppe is the accusative object placed first; Reichsbürger is the designation given to them. The pattern jemanden etwas nennen means “to call someone something”. Thus Die Mitglieder … nennt man auch Reichsbürger means “The members … are also called Reichsbürger”. Nennen has mixed past forms: nannte, hat genannt. Compare benennen, often used for formally naming something or naming it after someone.",
+  "cn": "称呼；把……叫作；说出或提及姓名、理由或例子。nennt 是第三人称单数现在时。原句主语是 man（人们），因此动词用单数 nennt，尽管 die Mitglieder 是复数。die Mitglieder von der Gruppe 是放在句首的第四格宾语；Reichsbürger 是给他们的称谓。jemanden etwas nennen 表示“把某人称作……”。所以 Die Mitglieder … nennt man auch Reichsbürger 意为“这个团体的成员也被称为 Reichsbürger”。nennen 为混合变化动词：nannte，hat genannt。对比 benennen，后者常用于正式命名或以某人之名命名。",
+  "de": "Meine Freunde nennen mich Alex.\nKönnen Sie mir ein Beispiel nennen?\nSie hat uns den Grund genannt.",
+  "exen": "My friends call me Alex.\nCan you give me an example?\nShe told us the reason.",
+  "excn": "我的朋友们叫我 Alex。\n您能给我举一个例子吗？\n她告诉了我们原因。",
+  "sourceDe": "Die Mitglieder von der Gruppe nennt man auch Reichsbürger.",
+  "sourceEn": "The members of the group are also called Reichsbürger.",
+  "sourceCn": "这个团体的成员也被称为“帝国公民”（Reichsbürger）。",
+  "quizDe": "nennen",
+  "quizEn": "to call|to name|to mention|to state",
+  "quizCn": "称呼|叫作|说出|提及",
+  "verbPresent": "er nennt",
+  "verbPast": "er nannte",
+  "verbPerfect": "er hat genannt"
+}

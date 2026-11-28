@@ -1,0 +1,19 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-16",
+  "sourceDe": "Der Bundestag hat erst einmal über die härteren Strafen diskutiert.",
+  "sourceEn": "For now, the Bundestag has discussed the harsher penalties.",
+  "sourceCn": "联邦议院目前先讨论了更严厉的处罚。",
+  "id": "hart-adj",
+  "word": "hart",
+  "type": "adj",
+  "pron": "hart → härter → am härtesten · die härteren Strafen (Akkusativ Plural) · hartes Brot; harte Arbeit",
+  "en": "Hard; tough; harsh or severe. Härteren is an inflected comparative of hart: hart → härter (“harder” or, for penalties, “harsher”). In die härteren Strafen, the comparative takes the adjective ending -en after the definite article die in the plural. Über takes the accusative here: über etwas diskutieren = to discuss something. The ending -en does not make this phrase dative; die härteren Strafen is accusative plural. Other uses include physical hardness (hartes Brot), difficult work (harte Arbeit), and a severe judgement (ein hartes Urteil).",
+  "cn": "硬的；艰难的；严厉的。härteren 是 hart 比较级的变格形式：hart → härter（更硬的；处罚更严厉的）。die härteren Strafen 中，复数定冠词 die 后，比较级形容词加 -en。über etwas diskutieren 表示讨论某事，此处 über 后接第四格；不能仅因形容词词尾为 -en 就认为是第三格，die härteren Strafen 在这里是复数第四格。其他用法：hartes Brot（硬面包）、harte Arbeit（艰苦的工作）、ein hartes Urteil（严厉的判决）。",
+  "de": "Das Brot ist hart geworden.\nDie Arbeit war härter als erwartet.\nFür dieses Vergehen droht eine harte Strafe.",
+  "exen": "The bread has gone hard.\nThe work was harder than expected.\nThis offence carries the possibility of a severe penalty.",
+  "excn": "面包变硬了。\n这份工作比预期更艰苦。\n这种违法行为可能受到严厉处罚。",
+  "quizDe": "hart",
+  "quizEn": "hard|tough|harsh|severe",
+  "quizCn": "硬的|艰难的|严厉的"
+}

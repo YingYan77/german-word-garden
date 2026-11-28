@@ -1,0 +1,19 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-11-17",
+  "id": "immunitaet-noun",
+  "word": "die Immunität",
+  "type": "noun",
+  "pron": "meist Singular · Genitiv/Dativ: der Immunität · Plural fachsprachlich: die Immunitäten · immun",
+  "en": "Immunity. In political or legal contexts, protection against certain official proceedings; in biology, resistance to a disease. The source uses the political/legal sense. Immunität is the accusative object of bekommen, used without an article. Könnte is the subjunctive II of können, expressing a possibility, not a certainty: he could obtain immunity. The exact meaning of a particular immunity depends on context.",
+  "cn": "豁免权；免疫力。政治或法律语境中指针对某些官方程序的豁免；生物学中指对疾病的抵抗能力。来源使用政治或法律含义。Immunität 是 bekommen 的第四格宾语，这里不带冠词。könnte 是 können 的第二虚拟式，表示可能性而非确定事实：他可能获得豁免权。具体豁免的含义取决于语境。",
+  "de": "In der Debatte geht es um parlamentarische Immunität.\nDer Artikel erklärt den Begriff Immunität.\nDie Abgeordnete spricht über die Aufhebung der Immunität.",
+  "exen": "The debate concerns parliamentary immunity.\nThe article explains the term immunity.\nThe member of parliament speaks about lifting immunity.",
+  "excn": "这场辩论讨论议会豁免权。\n这篇文章解释“豁免权／免疫力”一词。\n这位议员谈及解除豁免权。",
+  "quizDe": "die Immunität",
+  "quizEn": "immunity",
+  "quizCn": "豁免权|免疫力",
+  "sourceDe": "Wenn Penya zurücktritt, dann könnte er Immunität bekommen.",
+  "sourceEn": "If Penya resigns, he could obtain immunity.",
+  "sourceCn": "如果 Penya 辞职，他可能获得豁免权。"
+}

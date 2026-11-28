@@ -1,0 +1,19 @@
+{
+  "id": "weich-adj",
+  "word": "weich",
+  "type": "adj",
+  "pron": "weich → weicher → am weichsten · Gegenteil: hart",
+  "en": "Soft; tender; yielding to pressure. Used for food, materials and textures. Das Brot ist innen weich und aussen knusprig contrasts a soft inside with a crisp outside.",
+  "cn": "柔软的；松软的；软嫩的。可形容食物、材料和触感。反义词 hart（硬的）。innen weich und aussen knusprig 表示“里面松软、外面酥脆”。",
+  "de": "Das frische Brot ist innen weich.\nDieses Kissen fühlt sich weich an.",
+  "exen": "The fresh bread is soft inside.\nThis cushion feels soft.",
+  "excn": "新鲜面包里面很松软。\n这个靠垫摸起来很柔软。",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "quizDe": "weich",
+  "quizEn": "soft|tender",
+  "quizCn": "柔软的|松软的|软嫩的",
+  "sourceDe": "Ein frisches Toastbrot ist sehr weich.",
+  "sourceEn": "A fresh toast loaf is very soft.",
+  "sourceCn": "新鲜的吐司面包很松软。"
+}
