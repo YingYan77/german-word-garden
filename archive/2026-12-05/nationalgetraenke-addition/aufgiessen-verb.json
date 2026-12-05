@@ -1,0 +1,22 @@
+{
+  "id": "aufgiessen-verb",
+  "word": "aufgiessen",
+  "type": "verb",
+  "pron": "aufgiessen → giesst auf → goss auf → hat aufgegossen · trennbar · DE: aufgießen",
+  "en": "To pour liquid onto or into something; to brew by adding hot water. Aufgegossen is the past participle. In the source, mit heisser Milch aufgegossen describes hot milk being poured onto the chocolate and espresso. Swiss spelling: aufgiessen; German spelling: aufgießen.",
+  "cn": "冲入液体；冲泡。aufgegossen 是第二分词，auf- 为可分前缀。原句 mit heißer Milch aufgegossen 指向巧克力和浓缩咖啡中冲入热牛奶。瑞士拼写为 aufgiessen，德国为 aufgießen。",
+  "de": "Sie giesst den Tee mit heissem Wasser auf.\nWir haben den Espresso mit heisser Milch aufgegossen.",
+  "exen": "She brews the tea by pouring hot water over it.\nWe poured hot milk into the espresso.",
+  "excn": "她用热水冲泡茶。\n我们往浓缩咖啡中冲入了热牛奶。",
+  "learningLabel": "B1",
+  "addedOn": "2026-12-05",
+  "quizDe": "aufgiessen",
+  "quizEn": "pour liquid onto|to pour liquid onto|brew|to brew",
+  "quizCn": "冲入液体|冲泡",
+  "sourceDe": "Flüssige Schokolade und Espresso mit heißer Milch aufgegossen und geschlagener Sahne.",
+  "sourceEn": "Liquid chocolate and espresso with hot milk poured over, and whipped cream.",
+  "sourceCn": "液态巧克力与浓缩咖啡，冲入热牛奶，并配上打发的奶油。",
+  "verbPresent": "er giesst auf",
+  "verbPast": "er goss auf",
+  "verbPerfect": "er hat aufgegossen"
+}

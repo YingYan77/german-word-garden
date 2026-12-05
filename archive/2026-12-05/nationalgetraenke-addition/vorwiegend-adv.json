@@ -1,0 +1,19 @@
+{
+  "id": "vorwiegend-adv",
+  "word": "vorwiegend",
+  "type": "adv",
+  "pron": "vorwiegend = hauptsächlich / überwiegend · vorwiegend aus … kommen",
+  "en": "Mainly; predominantly; chiefly. Indicates the largest part, not exclusivity. Vorwiegend aus Bayern kommen means “to come mainly from Bavaria”, not only from Bavaria.",
+  "cn": "主要地；大部分地。与 hauptsächlich、überwiegend 相近，表示占大部分，并非全部。vorwiegend aus Bayern kommen 表示主要来自巴伐利亚，而不是只来自那里。",
+  "de": "Das Bier kommt vorwiegend aus Bayern.\nIn diesem Geschäft werden vorwiegend regionale Produkte verkauft.",
+  "exen": "The beer comes mainly from Bavaria.\nThis shop mainly sells regional products.",
+  "excn": "这种啤酒主要来自巴伐利亚。\n这家商店主要销售本地产品。",
+  "learningLabel": "B1",
+  "addedOn": "2026-12-05",
+  "quizDe": "vorwiegend",
+  "quizEn": "mainly|predominantly|chiefly",
+  "quizCn": "主要地|大部分地",
+  "sourceDe": "Weizenbier, auch Weißbier, kommt vorwiegend aus Bayern, doch es hat auch in Nord-, West- und Ostdeutschland viele Freunde.",
+  "sourceEn": "Wheat beer, also called Weißbier, comes mainly from Bavaria, yet it also has many fans in northern, western and eastern Germany.",
+  "sourceCn": "小麦啤酒，也叫白啤，主要来自巴伐利亚，但在德国北部、西部和东部也有许多爱好者。"
+}

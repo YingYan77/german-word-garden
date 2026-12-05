@@ -1,0 +1,19 @@
+{
+  "id": "aehnlich-adj",
+  "word": "ähnlich",
+  "type": "adj",
+  "pron": "ähnlich → ähnlicher → am ähnlichsten · ähnlich wie …; jemandem/etwas (Dativ) ähnlich sein",
+  "en": "Similar; alike. Ähnlich wie … means “similar to …”. Another pattern is jemandem/etwas ähnlich sein, with a dative complement: Er ist seinem Vater ähnlich. Ähnlich does not mean exactly the same.",
+  "cn": "相似的；类似的。ähnlich wie … 表示“与……相似”。另一结构为 jemandem/etwas ähnlich sein，后接第三格：Er ist seinem Vater ähnlich（他像他的父亲）。并非完全相同。",
+  "de": "Dieser Kaffee schmeckt ähnlich wie der andere.\nSie ist ihrer Schwester sehr ähnlich.",
+  "exen": "This coffee tastes similar to the other one.\nShe is very similar to her sister.",
+  "excn": "这种咖啡的味道与另一种相似。\n她和她姐姐／妹妹很像。",
+  "learningLabel": "B1",
+  "addedOn": "2026-12-05",
+  "quizDe": "ähnlich",
+  "quizEn": "similar|alike",
+  "quizCn": "相似的|类似的",
+  "sourceDe": "Es schmeckt ähnlich wie Export, aber es ist nicht so herb und nicht so stark.",
+  "sourceEn": "It tastes similar to Export beer, but it is not as bitter or as strong.",
+  "sourceCn": "它的味道与 Export 啤酒相似，但没有那么苦，也没有那么烈。"
+}

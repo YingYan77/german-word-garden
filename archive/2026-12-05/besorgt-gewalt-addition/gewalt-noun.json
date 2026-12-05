@@ -1,0 +1,19 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-12-05",
+  "sourceDe": "Experten sind deshalb besorgt, dass Videospiele mit Gewalt wie GTA VI vor allem jüngeren Menschen schaden könnten.",
+  "sourceEn": "Experts are therefore concerned that video games containing violence, such as GTA VI, could particularly harm younger people.",
+  "sourceCn": "因此，专家担心，像 GTA VI 这样含有暴力内容的电子游戏可能尤其会伤害年轻人。",
+  "id": "gewalt-noun",
+  "word": "die Gewalt",
+  "type": "noun",
+  "pron": "meist ohne Plural (Bedeutung: violence) · Plural: die Gewalten (Kräfte oder Staatsgewalten) · mit Gewalt; Gewalt anwenden",
+  "en": "Violence; physical force. In Videospiele mit Gewalt, Gewalt means violence: video games containing violence. Mit takes the dative; the abstract noun has no article here. Gewalt is normally uncountable in this sense. In other contexts it can mean power or authority, as in die staatliche Gewalt (state authority); the plural Gewalten is used for powers or forces, as in Gewaltenteilung or Naturgewalten. Source corrections: Videospiel → Videospiele; mitgewartet → mit Gewalt; bezogt → besorgt; für allem → vor allem. The corrected dass-clause ends with schaden könnten. The quotation reports a concern, not an established effect.",
+  "cn": "暴力；强力。Videospiele mit Gewalt 中的 Gewalt 指“暴力”，整句意为“含有暴力内容的电子游戏”。mit 后接第三格；这里的抽象名词不带冠词。表示暴力时，Gewalt 通常不可数。在其他语境中也可指权力或权威，如 die staatliche Gewalt（国家权力）；复数 Gewalten 用于各种权力或力量，如国家权力的分立或 Naturgewalten（自然力量）。来源修正：Videospiel → Videospiele；mitgewartet → mit Gewalt；bezogt → besorgt；für allem → vor allem。修正后的 dass 从句以 schaden könnten 结尾。引文表达担忧，并非已证实的影响。",
+  "de": "Gewalt ist keine Lösung.\nDer Film enthält viel Gewalt.\nSie haben die Tür mit Gewalt geöffnet.",
+  "exen": "Violence is not a solution.\nThe film contains a lot of violence.\nThey forced the door open.",
+  "excn": "暴力不是解决办法。\n这部电影包含很多暴力内容。\n他们强行打开了门。",
+  "quizDe": "die Gewalt",
+  "quizEn": "violence|force",
+  "quizCn": "暴力|强力"
+}

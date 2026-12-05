@@ -1,0 +1,22 @@
+{
+  "id": "aufschaeumen-verb",
+  "word": "aufschäumen",
+  "type": "verb",
+  "pron": "aufschäumen → schäumt auf → schäumte auf → hat aufgeschäumt · trennbar",
+  "en": "To froth or foam; to make a liquid foamy. Milch aufschäumen means to froth milk. Aufgeschäumter in mit heisser, aufgeschäumter Milch is the past participle used as an adjective, with -er for feminine dative after mit.",
+  "cn": "打出泡沫；使起泡。Milch aufschäumen 表示打奶泡。可分前缀为 auf-。原文 mit heißer, aufgeschäumter Milch 中，第二分词作形容词，mit 后阴性第三格词尾为 -er。",
+  "de": "Ich schäume die Milch für den Cappuccino auf.\nSie hat die Milch mit einem kleinen Gerät aufgeschäumt.",
+  "exen": "I froth the milk for the cappuccino.\nShe frothed the milk with a small device.",
+  "excn": "我给卡布奇诺打奶泡。\n她用一个小工具把牛奶打出了泡沫。",
+  "learningLabel": "B1",
+  "addedOn": "2026-12-05",
+  "quizDe": "aufschäumen",
+  "quizEn": "froth|to froth|foam|to foam",
+  "quizCn": "打出泡沫|使起泡|打奶泡",
+  "sourceDe": "Der Klassiker europäischer Kaffeehaustradition: Espresso mit heißer, aufgeschäumter Milch.",
+  "sourceEn": "The classic of European coffee-house tradition: espresso with hot, frothed milk.",
+  "sourceCn": "欧洲咖啡馆传统中的经典：加入热奶泡的浓缩咖啡。",
+  "verbPresent": "er schäumt auf",
+  "verbPast": "er schäumte auf",
+  "verbPerfect": "er hat aufgeschäumt"
+}

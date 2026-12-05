@@ -1,0 +1,19 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-12-05",
+  "sourceDe": "Experten sind deshalb besorgt, dass Videospiele mit Gewalt wie GTA VI vor allem jüngeren Menschen schaden könnten.",
+  "sourceEn": "Experts are therefore concerned that video games containing violence, such as GTA VI, could particularly harm younger people.",
+  "sourceCn": "因此，专家担心，像 GTA VI 这样含有暴力内容的电子游戏可能尤其会伤害年轻人。",
+  "id": "besorgt-adj",
+  "word": "besorgt",
+  "type": "adj",
+  "pron": "besorgt · besorgter · am besorgtesten · besorgt sein; besorgt um + Akkusativ",
+  "en": "Worried; concerned. In Experten sind deshalb besorgt, besorgt is an adjective after sind: experts are therefore concerned. Besorgt um jemanden sein means to be worried about someone. In a different context, besorgt can also be the past participle of besorgen (to get or obtain), but that is not its meaning here. Source corrections: bezogt → besorgt; Videospiel → Videospiele; mitgewartet → mit Gewalt; für allem → vor allem. The sentence has been connected with dass and the verbs placed at the end: schaden könnten. The quotation reports a concern, not an established effect.",
+  "cn": "担心的；忧虑的。Experten sind deshalb besorgt 中，besorgt 是 sind 后的形容词，意为“专家因此感到担忧”。besorgt um jemanden sein 意为“担心某人”。在其他语境中，besorgt 也可以是 besorgen（弄到；购得）的第二分词，但此处不是这个意思。来源修正：bezogt → besorgt；Videospiel → Videospiele；mitgewartet → mit Gewalt；für allem → vor allem。用 dass 连接从句，并将 schaden könnten 放在句末。引文表达担忧，并非已证实的影响。",
+  "de": "Die Eltern sind besorgt um ihr Kind.\nSie sieht besorgt aus.\nIch bin besorgt, dass wir den Zug verpassen könnten.",
+  "exen": "The parents are worried about their child.\nShe looks worried.\nI am concerned that we might miss the train.",
+  "excn": "父母担心自己的孩子。\n她看起来很担忧。\n我担心我们可能会错过火车。",
+  "quizDe": "besorgt",
+  "quizEn": "worried|concerned",
+  "quizCn": "担心的|忧虑的"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "schmelzen-verb",
+  "word": "schmelzen",
+  "type": "verb",
+  "learningLabel": "B1",
+  "addedOn": "2026-11-28",
+  "pron": "schmelzen → er schmilzt → er schmolz → er ist geschmolzen · intransitiv: sein; transitiv: hat geschmolzen",
+  "en": "To melt. Schmilzt is the present-tense form for er/sie/es: the vowel changes from e to i. In the source, im Mund schmelzen means “to melt in the mouth”, describing very tender food. When something itself melts, use sein in the perfect: Die Butter ist geschmolzen. When someone melts something, use haben: Sie hat die Butter geschmolzen.",
+  "cn": "融化；使融化。schmilzt 是 er/sie/es 的现在时形式，词干元音由 e 变为 i。原句 im Mund schmelzen 表示“入口即化”，形容食物非常软嫩。某物自行融化时，完成时用 sein：Die Butter ist geschmolzen（黄油融化了）。某人使某物融化时用 haben：Sie hat die Butter geschmolzen（她把黄油融化了）。",
+  "de": "Die Schokolade schmilzt im Mund.\nDas Eis ist in der Sonne geschmolzen.\nSie hat die Butter in einem Topf geschmolzen.",
+  "exen": "The chocolate melts in your mouth.\nThe ice melted in the sun.\nShe melted the butter in a saucepan.",
+  "excn": "巧克力入口即化。\n冰在阳光下融化了。\n她在锅里把黄油融化了。",
+  "sourceDe": "Das Fleisch schmilzt ja fast im Mund.",
+  "sourceEn": "The meat practically melts in your mouth.",
+  "sourceCn": "肉几乎入口即化。",
+  "quizDe": "schmelzen",
+  "quizEn": "to melt|melt",
+  "quizCn": "融化|使融化",
+  "verbPresent": "er schmilzt",
+  "verbPast": "er schmolz",
+  "verbPerfect": "er ist geschmolzen"
+}

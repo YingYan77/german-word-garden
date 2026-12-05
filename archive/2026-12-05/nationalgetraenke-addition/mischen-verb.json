@@ -1,0 +1,22 @@
+{
+  "id": "mischen-verb",
+  "word": "mischen",
+  "type": "verb",
+  "pron": "mischen → mischt → mischte → hat gemischt · etwas mit + Dativ mischen",
+  "en": "To mix; to blend. Pattern: etwas (accusative) mit etwas (dative) mischen. The related noun is die Mischung. In the source, Berliner Weisse is the object supplied by the heading; man is the subject.",
+  "cn": "混合；调和。结构：etwas（第四格）mit etwas（第三格）mischen。相关名词 die Mischung（混合物）。原句标题 Berliner Weiße 是宾语，man 是主语。",
+  "de": "Ich mische den Saft mit Mineralwasser.\nSie hat die beiden Farben gemischt.",
+  "exen": "I mix the juice with mineral water.\nShe mixed the two colours.",
+  "excn": "我把果汁和矿泉水混合。\n她把两种颜色混合了。",
+  "learningLabel": "B1",
+  "addedOn": "2026-12-05",
+  "quizDe": "mischen",
+  "quizEn": "mix|to mix|blend|to blend",
+  "quizCn": "混合|调和",
+  "sourceDe": "mischt man oft mit Himbeer- oder Waldmeistersaft.",
+  "sourceEn": "It is often mixed with raspberry or woodruff juice.",
+  "sourceCn": "人们经常把它与覆盆子汁或香车叶草汁混合。",
+  "verbPresent": "er mischt",
+  "verbPast": "er mischte",
+  "verbPerfect": "er hat gemischt"
+}

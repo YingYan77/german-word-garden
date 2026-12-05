@@ -1,0 +1,19 @@
+{
+  "id": "anhaltend-adj",
+  "word": "anhaltend",
+  "type": "adj",
+  "pron": "anhaltend · anhaltendes Aroma · von anhalten → hält an → hielt an → hat angehalten",
+  "en": "Lasting; persistent; continuing. Anhaltendes Aroma means a lingering aroma. Anhaltend comes from anhalten in the sense “to last or continue”; -es is the adjective ending before neuter Aroma without an article.",
+  "cn": "持久的；持续的。anhaltendes Aroma 表示香气持久。来自 anhalten（持续）这一含义，-es 为无冠词中性名词 Aroma 前的形容词词尾。",
+  "de": "Dieser Kaffee hat ein anhaltendes Aroma.\nAnhaltender Regen hat die Strassen überschwemmt.",
+  "exen": "This coffee has a lingering aroma.\nPersistent rain has flooded the roads.",
+  "excn": "这种咖啡香气持久。\n持续降雨淹没了道路。",
+  "learningLabel": "B1",
+  "addedOn": "2026-12-05",
+  "quizDe": "anhaltend",
+  "quizEn": "lasting|persistent|continuing|lingering",
+  "quizCn": "持久的|持续的",
+  "sourceDe": "Kaffee in seiner konzentriertesten Form, kräftiger Geschmack, anhaltendes Aroma",
+  "sourceEn": "Coffee in its most concentrated form, strong flavour, lingering aroma.",
+  "sourceCn": "最浓缩形态的咖啡，味道浓烈，香气持久。"
+}

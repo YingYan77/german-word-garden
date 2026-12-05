@@ -1,0 +1,22 @@
+{
+  "id": "schuetzen-verb",
+  "word": "schützen",
+  "type": "verb",
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-12-05",
+  "pron": "schützen → schützt → schützte → hat geschützt · regelmässig, nicht trennbar · jemanden/etwas schützen (Akkusativ); vor + Dativ; sich schützen",
+  "en": "To protect; to safeguard. Jemanden/etwas vor etwas schützen means to protect someone/something from something: the protected person or thing is accusative, and vor takes the dative. Sich schützen means to protect oneself. In the source, schützen is the infinitive after sollten (should), without zu. Unsere Länder is the accusative object; vor dem Gericht means from the court. Source correction: für den → vor dem. Gericht is neuter (das Gericht); für das Gericht would mean for the court. This quotation reports what Trump says; it does not establish the claim as fact.",
+  "cn": "保护；维护。jemanden/etwas vor etwas schützen 表示“保护某人或某物免受某事物的伤害”：受保护的人或物用第四格，vor 后接第三格。sich schützen 意为“保护自己”。来源中的 schützen 是情态动词 sollten（应该）后的不带 zu 的动词原形。unsere Länder 是第四格宾语；vor dem Gericht 意为“免受该法院的影响”。来源修正：für den → vor dem。Gericht 是中性名词（das Gericht）；für das Gericht 意为“为了该法院”。此引文转述特朗普的说法，不代表该说法已获证实。",
+  "de": "Diese Jacke schützt dich vor dem Regen.\nWir müssen die Umwelt schützen.\nSie schützt sich mit Sonnencreme vor der Sonne.",
+  "exen": "This jacket protects you from the rain.\nWe must protect the environment.\nShe protects herself from the sun with sunscreen.",
+  "excn": "这件夹克可以保护你不被雨淋。\n我们必须保护环境。\n她涂防晒霜来保护自己免受日晒。",
+  "sourceDe": "Trump sagt, wir sollten unsere Länder vor dem Gericht schützen.",
+  "sourceEn": "Trump says we should protect our countries from the court.",
+  "sourceCn": "特朗普说，我们应该保护自己的国家，使其免受该法院的影响。",
+  "quizDe": "schützen",
+  "quizEn": "to protect|to safeguard",
+  "quizCn": "保护|维护",
+  "verbPresent": "er schützt",
+  "verbPast": "er schützte",
+  "verbPerfect": "er hat geschützt"
+}

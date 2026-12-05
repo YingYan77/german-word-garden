@@ -1,0 +1,22 @@
+{
+  "id": "schlagen-verb",
+  "word": "schlagen",
+  "type": "verb",
+  "pron": "schlagen → schlägt → schlug → hat geschlagen · Sahne schlagen; geschlagene Sahne",
+  "en": "To beat; to hit; in cooking, to whip. Geschlagener is the past participle used as an adjective: geschlagene Sahne means whipped cream. In the source, geschlagener Sahne has feminine dative -er, with mit understood from the preceding phrase.",
+  "cn": "打；击打；烹饪中指打发、搅打。geschlagener 是第二分词作形容词的形式。geschlagene Sahne 表示打发的奶油；原文 geschlagener Sahne 为阴性第三格，承接前面的 mit。",
+  "de": "Sie schlägt die Sahne, bis sie fest ist.\nBitte schlag nicht auf den Tisch.",
+  "exen": "She whips the cream until it is stiff.\nPlease do not hit the table.",
+  "excn": "她把奶油打发至硬挺。\n请不要拍打桌子。",
+  "learningLabel": "B1",
+  "addedOn": "2026-12-05",
+  "quizDe": "schlagen",
+  "quizEn": "whip|to whip|beat|to beat|hit|to hit",
+  "quizCn": "打发|搅打|打|击打",
+  "sourceDe": "Flüssige Schokolade und Espresso mit heißer Milch aufgegossen und geschlagener Sahne.",
+  "sourceEn": "Liquid chocolate and espresso with hot milk poured over, and whipped cream.",
+  "sourceCn": "液态巧克力与浓缩咖啡，冲入热牛奶，并配上打发的奶油。",
+  "verbPresent": "er schlägt",
+  "verbPast": "er schlug",
+  "verbPerfect": "er hat geschlagen"
+}

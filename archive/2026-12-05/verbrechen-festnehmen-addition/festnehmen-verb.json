@@ -1,0 +1,22 @@
+{
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-12-05",
+  "sourceDe": "Es wird nämlich, dass Putin wegen Verbrechen gegen die Ukraine festgenommen wird.",
+  "sourceEn": "[The German opening is incomplete.] … that Putin is arrested for crimes against Ukraine.",
+  "sourceCn": "【德语开头不完整。】……普京因针对乌克兰的罪行而被逮捕。",
+  "id": "festnehmen-verb",
+  "word": "festnehmen",
+  "type": "verb",
+  "pron": "festnehmen → nimmt fest → nahm fest → hat festgenommen · unregelmässig, trennbar · jemanden festnehmen (Akkusativ)",
+  "en": "To arrest; to take someone into custody. Festgenommen is the past participle (Partizip II) of the separable verb festnehmen. In the source, festgenommen wird is present passive: is arrested; the dass-clause places wird at the end. Compare active Die Polizei nimmt ihn fest with passive Er wird festgenommen. Source correction: der Ukraine → die Ukraine after gegen; the stray word Tests was removed. The opening Es wird nämlich, dass is incomplete; no missing verb has been supplied.",
+  "cn": "逮捕；拘捕。festgenommen 是可分动词 festnehmen 的第二分词。来源中的 festgenommen wird 是现在时被动态，意为“被逮捕”；在 dass 从句中，wird 放在句末。对比主动句 Die Polizei nimmt ihn fest（警方逮捕他）与被动句 Er wird festgenommen（他被逮捕）。来源修正：gegen 后的 der Ukraine 改为 die Ukraine；删除误插的 Tests。开头 Es wird nämlich, dass 不完整，未擅自补入缺失动词。",
+  "de": "Die Polizei nimmt einen Verdächtigen fest.\nDie Verdächtige wurde gestern festgenommen.\nDie Polizei hat zwei Personen festgenommen.",
+  "exen": "The police arrest a suspect.\nThe female suspect was arrested yesterday.\nThe police have arrested two people.",
+  "excn": "警方逮捕一名嫌疑人。\n那名女性嫌疑人昨天被逮捕了。\n警方逮捕了两个人。",
+  "quizDe": "festnehmen",
+  "quizEn": "to arrest|to take into custody",
+  "quizCn": "逮捕|拘捕",
+  "verbPresent": "er nimmt fest",
+  "verbPast": "er nahm fest",
+  "verbPerfect": "er hat festgenommen"
+}

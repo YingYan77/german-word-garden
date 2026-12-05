@@ -1,0 +1,22 @@
+{
+  "id": "wegwerfen-verb",
+  "word": "wegwerfen",
+  "type": "verb",
+  "learningLabel": "tagesschau",
+  "addedOn": "2026-12-05",
+  "pron": "wegwerfen → wirft weg → warf weg → hat weggeworfen · unregelmässig, trennbar · etwas wegwerfen (Akkusativ)",
+  "en": "To throw away; to discard. In the source, Lebensmittel wegwerfen means to throw away food. Wegwerfen is a separable verb: Er wirft das Essen weg. After the modal verb müssen, the infinitive stays together at the end: müssen … wegwerfen. Deshalb means therefore / for that reason. Source correction: the comma after Supermärkte was removed; a subject is not separated from its verb by a comma here.",
+  "cn": "扔掉；丢弃。来源中的 Lebensmittel wegwerfen 意为“丢弃食品”。wegwerfen 是可分动词：Er wirft das Essen weg（他把食物扔掉）。在情态动词 müssen 后，动词原形不拆开，放在句末：müssen … wegwerfen。deshalb 意为“因此；出于这个原因”。来源修正：删除 Supermärkte 后的逗号；这里主语和谓语之间不应加逗号。",
+  "de": "Wir werfen keine guten Lebensmittel weg.\nSie hat die kaputte Tasse weggeworfen.\nBitte wirf den Zettel nicht weg.",
+  "exen": "We do not throw away food that is still good.\nShe threw away the broken cup.\nPlease do not throw away the note.",
+  "excn": "我们不丢弃仍然可以食用的食品。\n她把坏掉的杯子扔掉了。\n请不要把那张便条扔掉。",
+  "sourceDe": "Viele Supermärkte müssen deshalb Lebensmittel wegwerfen.",
+  "sourceEn": "Many supermarkets therefore have to throw away food.",
+  "sourceCn": "因此，许多超市不得不丢弃食品。",
+  "quizDe": "wegwerfen",
+  "quizEn": "to throw away|to discard",
+  "quizCn": "扔掉|丢弃",
+  "verbPresent": "er wirft weg",
+  "verbPast": "er warf weg",
+  "verbPerfect": "er hat weggeworfen"
+}
