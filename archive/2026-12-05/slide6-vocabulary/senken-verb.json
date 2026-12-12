@@ -1,0 +1,22 @@
+{
+  "id": "senken-verb",
+  "word": "senken",
+  "type": "verb",
+  "pron": "senken → senkt → senkte → hat gesenkt · etwas (Akkusativ) senken · Gegensatz: erhöhen",
+  "en": "To lower; to reduce a level, amount or price. Transitive: someone lowers something. Compare Die Firma senkt die Preise (the company lowers prices) with Die Preise sinken (prices fall by themselves). Senken: senkte, hat gesenkt; sinken: sank, ist gesunken.",
+  "cn": "降低；使下降。为及物动词，后接第四格宾语。对比 Die Firma senkt die Preise（公司降低价格）与 Die Preise sinken（价格下降）。senken：senkte、hat gesenkt；sinken：sank、ist gesunken。",
+  "de": "Die Firma senkt die Preise.\nWir haben die Temperatur im Zimmer gesenkt.",
+  "exen": "The company lowers its prices.\nWe lowered the temperature in the room.",
+  "excn": "公司降低价格。\n我们降低了室内温度。",
+  "learningLabel": "B1",
+  "addedOn": "2026-12-05",
+  "quizDe": "senken",
+  "quizEn": "lower|to lower|reduce|to reduce",
+  "quizCn": "降低|使下降",
+  "sourceDe": "senken",
+  "sourceEn": "Vocabulary item from slide 6: lower.",
+  "sourceCn": "第6页词汇练习中的词条：降低。",
+  "verbPresent": "er senkt",
+  "verbPast": "er senkte",
+  "verbPerfect": "er hat gesenkt"
+}

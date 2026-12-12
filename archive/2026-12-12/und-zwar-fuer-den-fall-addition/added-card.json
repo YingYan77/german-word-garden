@@ -1,0 +1,19 @@
+{
+  "id": "und-zwar-fuer-den-fall-phrase",
+  "word": "und zwar für den Fall, dass ...",
+  "type": "other",
+  "learningLabel": "B1",
+  "addedOn": "2026-12-12",
+  "pron": "und zwar = specifically / genauer gesagt · für den Fall, dass ... = in the event that ... · dass-clause: finite verb at the end",
+  "en": "Specifically in the event that; specifically if. This combines und zwar (to specify or clarify) with für den Fall, dass (to introduce a condition). Unlike zwar ... aber ..., it does not express a contrast.",
+  "cn": "具体来说，在……情况下；也就是，如果……。由 und zwar（具体来说、确切地说）和 für den Fall, dass（在……情况下）组合而成。不同于表示转折的 zwar ... aber ...。dass 从句的变位动词放在句尾。",
+  "de": "Ich nehme einen Schirm mit, und zwar für den Fall, dass es regnet.\nWir haben einen Ersatzplan, und zwar für den Fall, dass der Zug ausfällt.",
+  "exen": "I am taking an umbrella, specifically in case it rains.\nWe have a backup plan, specifically in case the train is cancelled.",
+  "excn": "我带上一把伞，具体来说，是为了防备下雨。\n我们有一个备用计划，具体来说，是为了防备火车停运。",
+  "quizDe": "und zwar für den Fall, dass",
+  "quizEn": "specifically in the event that|specifically if|specifically in case",
+  "quizCn": "具体来说，在……情况下|也就是，如果……",
+  "sourceDe": "Der Übergang von der Grundschule auf das Gymnasium stellt eine weitere Alternative dar, und zwar für den Fall, dass das Abitur und damit ein spätes Universitätsstudium angestrebt werden.",
+  "sourceEn": "The transition from primary school to a Gymnasium represents another alternative, specifically if the aim is to obtain the Abitur and, with it, undertake university studies at a later stage.",
+  "sourceCn": "从小学升入文理中学是另一种选择，具体来说，适用于以取得高中毕业资格（Abitur）并进而在之后进入大学学习为目标的情况。"
+}

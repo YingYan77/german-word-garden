@@ -1,0 +1,22 @@
+{
+  "id": "verringern-verb",
+  "word": "verringern",
+  "type": "verb",
+  "pron": "verringern → verringert → verringerte → hat verringert · etwas verringern; sich verringern",
+  "en": "To reduce; to decrease; to make smaller or less. With an object: den Verbrauch verringern (reduce consumption). Reflexive sich verringern means to decrease or become less. The prefix ver- is inseparable, so the participle is verringert, without ge-.",
+  "cn": "减少；减小。带宾语时表示使某物变少，如 den Verbrauch verringern（减少消耗）。反身形式 sich verringern 表示自行减少、变小。ver- 不可分，第二分词 verringert 不加 ge-。",
+  "de": "Ich möchte meinen Kaffeekonsum verringern.\nDie Wartezeit hat sich deutlich verringert.",
+  "exen": "I would like to reduce my coffee consumption.\nThe waiting time has decreased significantly.",
+  "excn": "我想减少咖啡摄入量。\n等待时间明显缩短了。",
+  "learningLabel": "B1",
+  "addedOn": "2026-12-05",
+  "quizDe": "verringern",
+  "quizEn": "reduce|to reduce|decrease|to decrease",
+  "quizCn": "减少|减小",
+  "sourceDe": "verringern",
+  "sourceEn": "Vocabulary item from slide 6: reduce.",
+  "sourceCn": "第6页词汇练习中的词条：减少。",
+  "verbPresent": "er verringert",
+  "verbPast": "er verringerte",
+  "verbPerfect": "er hat verringert"
+}
